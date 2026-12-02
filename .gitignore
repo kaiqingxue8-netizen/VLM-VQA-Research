@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Model checkpoints
+*.pth
+*.pt
+*.safetensors
+
+# Temporary files
+*.log
+.ipynb_checkpoints/

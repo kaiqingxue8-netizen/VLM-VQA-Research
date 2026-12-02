@@ -1,0 +1,226 @@
+{
+    "dataset_examples": 400,
+    "scoring_method": "Custom VQA leave-one-annotator-out scoring with basic answer normalization; not official evaluator",
+    "bootstrap_iterations": 10000,
+    "permutation_iterations": 10000,
+    "random_seed": 42,
+    "paired_comparisons": [
+        {
+            "experiment": "Prompting",
+            "condition_a": "Direct",
+            "condition_b": "Concise",
+            "examples": 400,
+            "accuracy_a_percent": 67.4,
+            "accuracy_b_percent": 77.78,
+            "mean_paired_difference_pp": 10.375,
+            "bootstrap_95ci_lower_pp": 6.975,
+            "bootstrap_95ci_upper_pp": 13.876,
+            "permutation_p_value": 0.0001,
+            "exact_answer_consistency_percent": 72.5
+        },
+        {
+            "experiment": "Prompting",
+            "condition_a": "Direct",
+            "condition_b": "Structured",
+            "examples": 400,
+            "accuracy_a_percent": 67.4,
+            "accuracy_b_percent": 75.68,
+            "mean_paired_difference_pp": 8.275,
+            "bootstrap_95ci_lower_pp": 4.85,
+            "bootstrap_95ci_upper_pp": 11.8,
+            "permutation_p_value": 0.0001,
+            "exact_answer_consistency_percent": 74.75
+        },
+        {
+            "experiment": "Prompting",
+            "condition_a": "Concise",
+            "condition_b": "Structured",
+            "examples": 400,
+            "accuracy_a_percent": 77.78,
+            "accuracy_b_percent": 75.68,
+            "mean_paired_difference_pp": -2.1,
+            "bootstrap_95ci_lower_pp": -4.875,
+            "bootstrap_95ci_upper_pp": 0.625,
+            "permutation_p_value": 0.13309,
+            "exact_answer_consistency_percent": 83.5
+        },
+        {
+            "experiment": "Image robustness",
+            "condition_a": "Original",
+            "condition_b": "Low resolution",
+            "examples": 400,
+            "accuracy_a_percent": 77.78,
+            "accuracy_b_percent": 72.53,
+            "mean_paired_difference_pp": -5.25,
+            "bootstrap_95ci_lower_pp": -8.251,
+            "bootstrap_95ci_upper_pp": -2.3,
+            "permutation_p_value": 0.0008,
+            "exact_answer_consistency_percent": 78.75
+        },
+        {
+            "experiment": "Image robustness",
+            "condition_a": "Original",
+            "condition_b": "Blurred",
+            "examples": 400,
+            "accuracy_a_percent": 77.78,
+            "accuracy_b_percent": 72.28,
+            "mean_paired_difference_pp": -5.5,
+            "bootstrap_95ci_lower_pp": -8.525,
+            "bootstrap_95ci_upper_pp": -2.5,
+            "permutation_p_value": 0.0002,
+            "exact_answer_consistency_percent": 78.75
+        }
+    ],
+    "category_performance": [
+        {
+            "experiment_condition": "Direct",
+            "question_category": "Yes/No",
+            "examples": 166,
+            "vqa_accuracy_percent": 88.73
+        },
+        {
+            "experiment_condition": "Direct",
+            "question_category": "Number",
+            "examples": 47,
+            "vqa_accuracy_percent": 67.87
+        },
+        {
+            "experiment_condition": "Direct",
+            "question_category": "Other",
+            "examples": 187,
+            "vqa_accuracy_percent": 48.34
+        },
+        {
+            "experiment_condition": "Concise",
+            "question_category": "Yes/No",
+            "examples": 166,
+            "vqa_accuracy_percent": 90.84
+        },
+        {
+            "experiment_condition": "Concise",
+            "question_category": "Number",
+            "examples": 47,
+            "vqa_accuracy_percent": 71.91
+        },
+        {
+            "experiment_condition": "Concise",
+            "question_category": "Other",
+            "examples": 187,
+            "vqa_accuracy_percent": 67.65
+        },
+        {
+            "experiment_condition": "Structured",
+            "question_category": "Yes/No",
+            "examples": 166,
+            "vqa_accuracy_percent": 89.4
+        },
+        {
+            "experiment_condition": "Structured",
+            "question_category": "Number",
+            "examples": 47,
+            "vqa_accuracy_percent": 68.94
+        },
+        {
+            "experiment_condition": "Structured",
+            "question_category": "Other",
+            "examples": 187,
+            "vqa_accuracy_percent": 65.19
+        },
+        {
+            "experiment_condition": "Original",
+            "question_category": "Yes/No",
+            "examples": 166,
+            "vqa_accuracy_percent": 90.84
+        },
+        {
+            "experiment_condition": "Original",
+            "question_category": "Number",
+            "examples": 47,
+            "vqa_accuracy_percent": 71.91
+        },
+        {
+            "experiment_condition": "Original",
+            "question_category": "Other",
+            "examples": 187,
+            "vqa_accuracy_percent": 67.65
+        },
+        {
+            "experiment_condition": "Low resolution",
+            "question_category": "Yes/No",
+            "examples": 166,
+            "vqa_accuracy_percent": 85.54
+        },
+        {
+            "experiment_condition": "Low resolution",
+            "question_category": "Number",
+            "examples": 47,
+            "vqa_accuracy_percent": 71.06
+        },
+        {
+            "experiment_condition": "Low resolution",
+            "question_category": "Other",
+            "examples": 187,
+            "vqa_accuracy_percent": 61.34
+        },
+        {
+            "experiment_condition": "Blurred",
+            "question_category": "Yes/No",
+            "examples": 166,
+            "vqa_accuracy_percent": 81.08
+        },
+        {
+            "experiment_condition": "Blurred",
+            "question_category": "Number",
+            "examples": 47,
+            "vqa_accuracy_percent": 72.55
+        },
+        {
+            "experiment_condition": "Blurred",
+            "question_category": "Other",
+            "examples": 187,
+            "vqa_accuracy_percent": 64.39
+        }
+    ],
+    "answer_consistency": [
+        {
+            "experiment": "Prompting",
+            "condition_a": "Direct",
+            "condition_b": "Concise",
+            "identical_answers": 290,
+            "total_examples": 400,
+            "consistency_percent": 72.5
+        },
+        {
+            "experiment": "Prompting",
+            "condition_a": "Direct",
+            "condition_b": "Structured",
+            "identical_answers": 299,
+            "total_examples": 400,
+            "consistency_percent": 74.75
+        },
+        {
+            "experiment": "Prompting",
+            "condition_a": "Concise",
+            "condition_b": "Structured",
+            "identical_answers": 334,
+            "total_examples": 400,
+            "consistency_percent": 83.5
+        },
+        {
+            "experiment": "Image robustness",
+            "condition_a": "Original",
+            "condition_b": "Low resolution",
+            "identical_answers": 315,
+            "total_examples": 400,
+            "consistency_percent": 78.75
+        },
+        {
+            "experiment": "Image robustness",
+            "condition_a": "Original",
+            "condition_b": "Blurred",
+            "identical_answers": 315,
+            "total_examples": 400,
+            "consistency_percent": 78.75
+        }
+    ]
+}

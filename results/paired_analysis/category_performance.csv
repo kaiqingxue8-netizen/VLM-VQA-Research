@@ -1,0 +1,19 @@
+experiment_condition,question_category,examples,vqa_accuracy_percent
+Direct,Yes/No,166,88.73
+Direct,Number,47,67.87
+Direct,Other,187,48.34
+Concise,Yes/No,166,90.84
+Concise,Number,47,71.91
+Concise,Other,187,67.65
+Structured,Yes/No,166,89.4
+Structured,Number,47,68.94
+Structured,Other,187,65.19
+Original,Yes/No,166,90.84
+Original,Number,47,71.91
+Original,Other,187,67.65
+Low resolution,Yes/No,166,85.54
+Low resolution,Number,47,71.06
+Low resolution,Other,187,61.34
+Blurred,Yes/No,166,81.08
+Blurred,Number,47,72.55
+Blurred,Other,187,64.39

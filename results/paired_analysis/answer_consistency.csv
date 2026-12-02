@@ -1,0 +1,6 @@
+experiment,condition_a,condition_b,identical_answers,total_examples,consistency_percent
+Prompting,Direct,Concise,290,400,72.5
+Prompting,Direct,Structured,299,400,74.75
+Prompting,Concise,Structured,334,400,83.5
+Image robustness,Original,Low resolution,315,400,78.75
+Image robustness,Original,Blurred,315,400,78.75

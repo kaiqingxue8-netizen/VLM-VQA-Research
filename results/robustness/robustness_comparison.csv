@@ -1,0 +1,1201 @@
+condition,question_id,prediction,vqa_accuracy
+Original,100187002,no,1.0
+Original,278161005,unanswerable,0.0
+Original,134483004,no,1.0
+Original,117869005,yes,1.0
+Original,302260000,christmas,1.0
+Original,297944003,one,0.6
+Original,32364003,white,0.9
+Original,413522004,green,1.0
+Original,248069002,red,1.0
+Original,145824000,up,1.0
+Original,499727001,2,0.3
+Original,248767004,no,0.0
+Original,346214001,yellow,0.0
+Original,143450001,flag,1.0
+Original,223174004,no,1.0
+Original,455506003,green,1.0
+Original,4396000,no,1.0
+Original,397303002,tie,0.3
+Original,406647002,Ped Xing,1.0
+Original,376667002,white,1.0
+Original,296065000,green,1.0
+Original,470513002,kite,1.0
+Original,356280000,banquet,0.3
+Original,527906005,yes,1.0
+Original,480133026,planes,1.0
+Original,291144002,2,1.0
+Original,346586006,unanswerable,0.0
+Original,410221015,blue,1.0
+Original,62198003,no,1.0
+Original,346107000,smoke,1.0
+Original,192970004,giraffe,1.0
+Original,425226006,refrigerator,1.0
+Original,329421001,no,0.0
+Original,91883001,beer,1.0
+Original,137844000,yes,1.0
+Original,21604003,lights,1.0
+Original,393979001,forward,0.0
+Original,251920004,2,1.0
+Original,391187000,no,1.0
+Original,113095008,No,1.0
+Original,503660001,corvus,0.3
+Original,455610007,red,1.0
+Original,442952005,no,1.0
+Original,564851003,toilet,0.6
+Original,415828008,yes,1.0
+Original,424554000,0,0.6
+Original,121611002,yes,1.0
+Original,311303017,Pepsi,1.0
+Original,31041005,wedding,1.0
+Original,559101000,yes,1.0
+Original,55395001,yes,1.0
+Original,538163000,1,1.0
+Original,445658000,2,0.6
+Original,50355002,toll booth,0.0
+Original,277869003,no,1.0
+Original,175867002,yellow,1.0
+Original,391392004,yes,1.0
+Original,6074004,blue,0.9
+Original,368836001,short,1.0
+Original,331242000,walking away,0.0
+Original,82554002,yes,1.0
+Original,411282013,pepperoni,1.0
+Original,186240002,feeding,0.6
+Original,142360009,beanie,0.0
+Original,451120003,black,1.0
+Original,311304002,2,1.0
+Original,360512005,zebra,1.0
+Original,358884001,yes,1.0
+Original,52851005,no,1.0
+Original,482970002,windows,0.0
+Original,552217005,glasses,1.0
+Original,242665003,4,0.3
+Original,403065008,no,1.0
+Original,137490000,the bird is on the car,0.0
+Original,104095004,grass,1.0
+Original,33104001,snow,1.0
+Original,516422002,newspaper,0.9
+Original,42190002,no,1.0
+Original,273551000,no,1.0
+Original,165009007,spring,0.3
+Original,14549003,reading,0.0
+Original,55429001,2,1.0
+Original,564868001,black,1.0
+Original,330079000,landing,0.0
+Original,230619011,no,0.3
+Original,446522005,black,1.0
+Original,416827008,yellow,1.0
+Original,447194002,1,1.0
+Original,445561005,d-eouj,0.0
+Original,161586002,gray,1.0
+Original,498802001,yes,1.0
+Original,563281001,playing,0.3
+Original,504378000,air show,1.0
+Original,238806002,yes,1.0
+Original,363887008,fire hose,0.0
+Original,272241001,paso 750,1.0
+Original,357354002,no,0.3
+Original,99416010,2,1.0
+Original,418092001,yes,1.0
+Original,82229000,no,1.0
+Original,115776000,no,1.0
+Original,328530001,2,1.0
+Original,416968004,spring,0.3
+Original,200699000,one,1.0
+Original,140295001,10,0.0
+Original,301563014,skiing,1.0
+Original,100274002,yes,1.0
+Original,108651001,yellow,1.0
+Original,479440008,no,1.0
+Original,425120001,green,1.0
+Original,370090001,yes,1.0
+Original,571584021,yes,1.0
+Original,300865002,left,1.0
+Original,254814008,yes,1.0
+Original,532159001,no,0.3
+Original,295440003,Clear,1.0
+Original,528720009,no,1.0
+Original,391067002,smoked salmon,0.0
+Original,177069001,forward,0.0
+Original,320944001,hanging,1.0
+Original,563381008,white,0.3
+Original,271560003,no,1.0
+Original,69698000,"red peppers, onions, and cheese",0.0
+Original,473406005,no,1.0
+Original,375914000,metal pole,0.0
+Original,307993000,no,1.0
+Original,424174001,12,0.0
+Original,103035002,winter,0.6
+Original,76087002,yes,1.0
+Original,140713007,2,0.3
+Original,494072000,Christmas,1.0
+Original,200047001,tv,1.0
+Original,151877000,no,0.6
+Original,245701000,spectators,1.0
+Original,151394001,yes,1.0
+Original,167095000,castle,0.0
+Original,118542000,one,1.0
+Original,218017001,yes,1.0
+Original,476233011,yes,1.0
+Original,562632002,yes,1.0
+Original,249953001,blue,0.6
+Original,353347007,yes,1.0
+Original,50125008,yes,1.0
+Original,90956004,skiing,1.0
+Original,451714000,yes,1.0
+Original,183967001,cat,1.0
+Original,31878030,no,0.3
+Original,20107000,orange,1.0
+Original,209102000,blue,1.0
+Original,337375001,shadow,1.0
+Original,12991001,smiling,0.0
+Original,513555002,yes,1.0
+Original,137677006,yes,0.9
+Original,24480000,male,1.0
+Original,284365005,no,1.0
+Original,580608004,0,1.0
+Original,495088023,0,1.0
+Original,519744004,answer,0.0
+Original,500335000,no,1.0
+Original,193389004,unanswerable,0.0
+Original,474272002,yes,1.0
+Original,402233006,yes,1.0
+Original,56248000,no,1.0
+Original,186821006,bus,1.0
+Original,355179001,wii,1.0
+Original,332861003,2,0.0
+Original,81354000,yes,1.0
+Original,560993002,blue,0.0
+Original,216516003,yes,1.0
+Original,263594002,handicap,0.9
+Original,156324001,yes,1.0
+Original,245301002,gray and white,1.0
+Original,16523006,no,1.0
+Original,369485002,bathroom,1.0
+Original,475890003,no,1.0
+Original,250608008,white,0.6
+Original,203102001,orange,1.0
+Original,384661001,unanswerable,0.0
+Original,100438000,unanswerable,0.0
+Original,49731016,snow,0.3
+Original,395890001,yes,1.0
+Original,42793000,no,1.0
+Original,326820004,yellow,1.0
+Original,154053000,right,1.0
+Original,199055005,no,1.0
+Original,262531004,black,0.6
+Original,114458002,no,1.0
+Original,376247002,no,1.0
+Original,38479003,no,0.3
+Original,469543002,two,1.0
+Original,514598002,surfboard,1.0
+Original,550287003,no,1.0
+Original,470909030,no,1.0
+Original,15338001,sunny,1.0
+Original,359959000,no,0.0
+Original,567789004,yes,1.0
+Original,231169002,yes,1.0
+Original,470909025,3,1.0
+Original,168781012,1,1.0
+Original,29020001,morning,0.3
+Original,284365004,kitchen,1.0
+Original,54520002,broccoli,1.0
+Original,514668001,yes,1.0
+Original,285607006,sky,1.0
+Original,214123002,yes,1.0
+Original,386313004,fatbayou,0.0
+Original,81594000,trench coat,1.0
+Original,393284013,snowboard,0.0
+Original,486805005,no,1.0
+Original,309434014,silver,1.0
+Original,205451004,elephant,1.0
+Original,131504000,yes,1.0
+Original,278237003,0,1.0
+Original,315209002,white,1.0
+Original,260261009,2,0.6
+Original,44802013,no,1.0
+Original,27662005,1,1.0
+Original,532463000,5,1.0
+Original,428357005,planes,1.0
+Original,350107000,yes,1.0
+Original,548014003,glasses,1.0
+Original,482626000,brown,1.0
+Original,281512022,s,1.0
+Original,205002018,1,0.0
+Original,130773000,orange,1.0
+Original,403020007,yes,1.0
+Original,514396005,no,1.0
+Original,475223001,heron,0.3
+Original,515303002,no,0.3
+Original,542509002,office,1.0
+Original,411821001,clothes,1.0
+Original,365997003,3,1.0
+Original,334074002,no,1.0
+Original,216006006,no,1.0
+Original,548267005,no,1.0
+Original,38709004,yes,1.0
+Original,474344003,bat,1.0
+Original,356953000,two,1.0
+Original,455698005,2,1.0
+Original,161877017,no,1.0
+Original,83036063,poster,0.0
+Original,120248013,trees,1.0
+Original,115885002,no,1.0
+Original,371117011,on desk,0.3
+Original,160393002,yes,1.0
+Original,112997003,no,1.0
+Original,45467003,no,1.0
+Original,451674006,no,1.0
+Original,236865001,driveway,1.0
+Original,410221013,no,1.0
+Original,183833001,brick,0.6
+Original,458481005,overgrown,0.0
+Original,41923002,soy,0.0
+Original,491872000,yes,1.0
+Original,541783002,no,1.0
+Original,246327011,brown,0.3
+Original,556901001,lake,1.0
+Original,153061010,unanswerable,0.3
+Original,442609003,counter,0.0
+Original,133923001,white,0.0
+Original,484893002,sheep,1.0
+Original,85568000,no,1.0
+Original,33499001,2,0.3
+Original,222782003,amoco,1.0
+Original,163057003,3,0.3
+Original,131938002,yes,0.3
+Original,534335003,one,1.0
+Original,505400003,frisbee,1.0
+Original,360878000,no,0.3
+Original,401539002,herding,0.6
+Original,557564002,yes,0.6
+Original,140640012,no,1.0
+Original,528604019,yes,1.0
+Original,441472009,snowboarding,1.0
+Original,10040003,2,0.0
+Original,472030002,0,1.0
+Original,165752003,no,1.0
+Original,171740000,no,1.0
+Original,367535000,white,0.3
+Original,467022017,on the table,0.6
+Original,555461000,hat,1.0
+Original,83036046,none,0.0
+Original,543497008,brown,1.0
+Original,245764002,brush,1.0
+Original,219688005,no,1.0
+Original,89541000,yes,1.0
+Original,464682007,kraut,0.0
+Original,516194008,yes,1.0
+Original,125160002,yes,1.0
+Original,71495001,fire extinguisher,1.0
+Original,391463015,surfboard,1.0
+Original,321935011,no,0.3
+Original,158770007,teddy bear,0.6
+Original,144635000,2,1.0
+Original,407121002,keyboard,1.0
+Original,103723002,no,1.0
+Original,534957002,no,1.0
+Original,182820012,yes,1.0
+Original,62549001,glove,0.9
+Original,191533006,unanswerable,0.0
+Original,70528001,white,0.0
+Original,508985001,motorcycles,0.3
+Original,400815004,black,1.0
+Original,343963005,1,0.3
+Original,410328005,baseball,1.0
+Original,363559000,no,1.0
+Original,145208012,surfing,1.0
+Original,139637017,no,1.0
+Original,190095002,no,1.0
+Original,377730006,no,1.0
+Original,442809000,unanswerable,0.0
+Original,128059003,yes,1.0
+Original,146825016,32501,0.9
+Original,560598008,no,1.0
+Original,552153005,seaplane,0.6
+Original,551974017,beige,0.9
+Original,213649004,no,1.0
+Original,426259001,no,1.0
+Original,20403000,teddy bear,1.0
+Original,193348006,brushing teeth,1.0
+Original,288847012,2,0.0
+Original,171757001,night,1.0
+Original,462904001,horse,1.0
+Original,36484000,no,1.0
+Original,403995000,no,1.0
+Original,328286001,unanswerable,0.0
+Original,370929000,train,1.0
+Original,85007004,two,1.0
+Original,14029003,yes,1.0
+Original,138115000,short,0.0
+Original,364592004,grass,1.0
+Original,476417000,on the ground,0.3
+Original,133000008,yes,1.0
+Original,13379005,no,1.0
+Original,251065002,black,1.0
+Original,34417003,yes,1.0
+Original,155189001,no,1.0
+Original,190767003,no,1.0
+Original,204935000,Sugoipix,1.0
+Original,335132005,two,1.0
+Original,31092001,helmet,1.0
+Original,189845019,1,1.0
+Original,532548005,eggplant,0.0
+Original,23893000,baseball,1.0
+Original,446117002,fruit,1.0
+Original,524575003,wildebeest,0.0
+Original,450308001,knee deep,0.0
+Original,38726001,black watch,0.0
+Original,125085000,yes,1.0
+Original,125242000,paper,1.0
+Original,68198000,no,1.0
+Original,172716001,yes,1.0
+Original,324595002,frisbee,1.0
+Original,105737002,on the bookshelf,0.9
+Original,509194001,no,1.0
+Original,124991001,utility work ahead,1.0
+Original,85914000,broccoli,1.0
+Original,235252038,3,1.0
+Original,113867000,yes,1.0
+Original,205101015,no,1.0
+Original,415741000,no,1.0
+Original,27658002,None,0.0
+Original,291202000,yes,1.0
+Original,424879005,1,0.6
+Original,270376013,white,1.0
+Original,451915009,yes,1.0
+Original,571279011,yes,1.0
+Original,214527041,yes,1.0
+Original,401850004,no,1.0
+Original,238291001,unanswerable,0.0
+Original,570001000,no,1.0
+Original,401249004,no,1.0
+Original,138078000,standing still,1.0
+Original,91110001,white,1.0
+Original,465422002,no,1.0
+Original,76765001,yes,1.0
+Original,212766015,unanswerable,0.0
+Original,153976001,parking,1.0
+Original,372706006,white,0.3
+Original,470932007,bells,1.0
+Original,404687000,batman,0.0
+Original,551315000,yes,1.0
+Original,332027001,no,1.0
+Original,486093000,2,0.0
+Original,271785004,yes,1.0
+Original,106272026,earrings,0.0
+Original,558528000,Emerica,0.0
+Original,403087003,1,1.0
+Original,410493001,no,1.0
+Original,481582000,no,1.0
+Original,429174002,no,1.0
+Original,90010005,shoe,1.0
+Original,92765004,no,1.0
+Original,529806002,no,1.0
+Original,227901010,happy,1.0
+Original,548090003,no,1.0
+Original,455040001,yes,1.0
+Original,60932002,black and white,1.0
+Original,222054000,bus,1.0
+Original,480793001,candle,0.6
+Low resolution,100187002,no,1.0
+Low resolution,278161005,unanswerable,0.0
+Low resolution,134483004,no,1.0
+Low resolution,117869005,yes,1.0
+Low resolution,302260000,christmas,1.0
+Low resolution,297944003,one,0.6
+Low resolution,32364003,white,0.9
+Low resolution,413522004,green,1.0
+Low resolution,248069002,red,1.0
+Low resolution,145824000,up,1.0
+Low resolution,499727001,2,0.3
+Low resolution,248767004,no,0.0
+Low resolution,346214001,yellow and red,0.3
+Low resolution,143450001,flag,1.0
+Low resolution,223174004,no,1.0
+Low resolution,455506003,green,1.0
+Low resolution,4396000,no,1.0
+Low resolution,397303002,tie-dye,0.0
+Low resolution,406647002,unanswerable,0.0
+Low resolution,376667002,black and white,0.3
+Low resolution,296065000,orange,0.0
+Low resolution,470513002,kite,1.0
+Low resolution,356280000,banquet,0.3
+Low resolution,527906005,yes,1.0
+Low resolution,480133026,planes,1.0
+Low resolution,291144002,2,1.0
+Low resolution,346586006,unanswerable,0.0
+Low resolution,410221015,blue,1.0
+Low resolution,62198003,no,1.0
+Low resolution,346107000,smoke,1.0
+Low resolution,192970004,giraffe,1.0
+Low resolution,425226006,refrigerator,1.0
+Low resolution,329421001,no,0.0
+Low resolution,91883001,beer,1.0
+Low resolution,137844000,yes,1.0
+Low resolution,21604003,It has lights,0.0
+Low resolution,393979001,forward,0.0
+Low resolution,251920004,2,1.0
+Low resolution,391187000,no,1.0
+Low resolution,113095008,No,1.0
+Low resolution,503660001,corvus brachyrhynchos,0.0
+Low resolution,455610007,red,1.0
+Low resolution,442952005,no,1.0
+Low resolution,564851003,trash can,1.0
+Low resolution,415828008,yes,1.0
+Low resolution,424554000,0,0.6
+Low resolution,121611002,yes,1.0
+Low resolution,311303017,pepsi,1.0
+Low resolution,31041005,wedding,1.0
+Low resolution,559101000,yes,1.0
+Low resolution,55395001,yes,1.0
+Low resolution,538163000,1,1.0
+Low resolution,445658000,2,0.6
+Low resolution,50355002,toll booth,0.0
+Low resolution,277869003,no,1.0
+Low resolution,175867002,yellow,1.0
+Low resolution,391392004,yes,1.0
+Low resolution,6074004,blue,0.9
+Low resolution,368836001,short,1.0
+Low resolution,331242000,beach,0.0
+Low resolution,82554002,yes,1.0
+Low resolution,411282013,pepperoni,1.0
+Low resolution,186240002,feeding,0.6
+Low resolution,142360009,helmet,0.0
+Low resolution,451120003,black,1.0
+Low resolution,311304002,2,1.0
+Low resolution,360512005,zebra,1.0
+Low resolution,358884001,yes,1.0
+Low resolution,52851005,yes,0.9
+Low resolution,482970002,windows,0.0
+Low resolution,552217005,glasses,1.0
+Low resolution,242665003,3,0.3
+Low resolution,403065008,no,1.0
+Low resolution,137490000,the bird is on the car,0.0
+Low resolution,104095004,grass,1.0
+Low resolution,33104001,snow,1.0
+Low resolution,516422002,newspaper,0.9
+Low resolution,42190002,no,1.0
+Low resolution,273551000,no,1.0
+Low resolution,165009007,summer,1.0
+Low resolution,14549003,looking at phone,0.6
+Low resolution,55429001,2,1.0
+Low resolution,564868001,black,1.0
+Low resolution,330079000,landing,0.0
+Low resolution,230619011,no,0.3
+Low resolution,446522005,black,1.0
+Low resolution,416827008,yellow,1.0
+Low resolution,447194002,1,1.0
+Low resolution,445561005,d-e-c-l-u,0.0
+Low resolution,161586002,blue,0.0
+Low resolution,498802001,yes,1.0
+Low resolution,563281001,playing,0.3
+Low resolution,504378000,air show,1.0
+Low resolution,238806002,Yes,1.0
+Low resolution,363887008,tools,0.3
+Low resolution,272241001,pasod 750,0.0
+Low resolution,357354002,no,0.3
+Low resolution,99416010,two,1.0
+Low resolution,418092001,yes,1.0
+Low resolution,82229000,no,1.0
+Low resolution,115776000,no,1.0
+Low resolution,328530001,2,1.0
+Low resolution,416968004,summer,1.0
+Low resolution,200699000,one,1.0
+Low resolution,140295001,2,0.0
+Low resolution,301563014,skiing,1.0
+Low resolution,100274002,yes,1.0
+Low resolution,108651001,yellow,1.0
+Low resolution,479440008,no,1.0
+Low resolution,425120001,green,1.0
+Low resolution,370090001,yes,1.0
+Low resolution,571584021,no,0.0
+Low resolution,300865002,left,1.0
+Low resolution,254814008,yes,1.0
+Low resolution,532159001,no,0.3
+Low resolution,295440003,clear,1.0
+Low resolution,528720009,no,1.0
+Low resolution,391067002,salmon,1.0
+Low resolution,177069001,forward,0.0
+Low resolution,320944001,hanging,1.0
+Low resolution,563381008,white,0.3
+Low resolution,271560003,no,1.0
+Low resolution,69698000,red peppers,0.0
+Low resolution,473406005,no,1.0
+Low resolution,375914000,pole,0.9
+Low resolution,307993000,no,1.0
+Low resolution,424174001,20,0.0
+Low resolution,103035002,winter,0.6
+Low resolution,76087002,no,0.0
+Low resolution,140713007,0,1.0
+Low resolution,494072000,Christmas,1.0
+Low resolution,200047001,unanswerable,0.0
+Low resolution,151877000,no,0.6
+Low resolution,245701000,spectators,1.0
+Low resolution,151394001,yes,1.0
+Low resolution,167095000,castle,0.0
+Low resolution,118542000,1,1.0
+Low resolution,218017001,yes,1.0
+Low resolution,476233011,yes,1.0
+Low resolution,562632002,yes,1.0
+Low resolution,249953001,blue,0.6
+Low resolution,353347007,yes,1.0
+Low resolution,50125008,yes,1.0
+Low resolution,90956004,skiing,1.0
+Low resolution,451714000,no,0.0
+Low resolution,183967001,cat,1.0
+Low resolution,31878030,yes,1.0
+Low resolution,20107000,orange,1.0
+Low resolution,209102000,blue,1.0
+Low resolution,337375001,shadow,1.0
+Low resolution,12991001,She is looking at the computer,0.0
+Low resolution,513555002,yes,1.0
+Low resolution,137677006,yes,0.9
+Low resolution,24480000,male,1.0
+Low resolution,284365005,no,1.0
+Low resolution,580608004,0,1.0
+Low resolution,495088023,0,1.0
+Low resolution,519744004,unanswerable,0.0
+Low resolution,500335000,no,1.0
+Low resolution,193389004,unanswerable,0.0
+Low resolution,474272002,yes,1.0
+Low resolution,402233006,yes,1.0
+Low resolution,56248000,no,1.0
+Low resolution,186821006,bus,1.0
+Low resolution,355179001,wii,1.0
+Low resolution,332861003,2,0.0
+Low resolution,81354000,yes,1.0
+Low resolution,560993002,blue,0.0
+Low resolution,216516003,yes,1.0
+Low resolution,263594002,None,0.0
+Low resolution,156324001,yes,1.0
+Low resolution,245301002,gray and white,1.0
+Low resolution,16523006,no,1.0
+Low resolution,369485002,bathroom,1.0
+Low resolution,475890003,no,1.0
+Low resolution,250608008,blue and white,0.9
+Low resolution,203102001,orange,1.0
+Low resolution,384661001,unanswerable,0.0
+Low resolution,100438000,unanswerable,0.0
+Low resolution,49731016,snow,0.3
+Low resolution,395890001,no,1.0
+Low resolution,42793000,no,1.0
+Low resolution,326820004,yellow,1.0
+Low resolution,154053000,right,1.0
+Low resolution,199055005,no,1.0
+Low resolution,262531004,black,0.6
+Low resolution,114458002,no,1.0
+Low resolution,376247002,no,1.0
+Low resolution,38479003,no,0.3
+Low resolution,469543002,two,1.0
+Low resolution,514598002,surfboard,1.0
+Low resolution,550287003,no,1.0
+Low resolution,470909030,no,1.0
+Low resolution,15338001,sunny,1.0
+Low resolution,359959000,no,0.0
+Low resolution,567789004,yes,1.0
+Low resolution,231169002,yes,1.0
+Low resolution,470909025,2,0.0
+Low resolution,168781012,1,1.0
+Low resolution,29020001,daytime,0.3
+Low resolution,284365004,kitchen,1.0
+Low resolution,54520002,broccoli,1.0
+Low resolution,514668001,yes,1.0
+Low resolution,285607006,sky,1.0
+Low resolution,214123002,yes,1.0
+Low resolution,386313004,unanswerable,0.0
+Low resolution,81594000,trench,0.0
+Low resolution,393284013,snowboard,0.0
+Low resolution,486805005,no,1.0
+Low resolution,309434014,silver,1.0
+Low resolution,205451004,elephant,1.0
+Low resolution,131504000,no,0.0
+Low resolution,278237003,0,1.0
+Low resolution,315209002,white,1.0
+Low resolution,260261009,two,0.6
+Low resolution,44802013,no,1.0
+Low resolution,27662005,1,1.0
+Low resolution,532463000,4,0.0
+Low resolution,428357005,planes,1.0
+Low resolution,350107000,yes,1.0
+Low resolution,548014003,glasses,1.0
+Low resolution,482626000,brown,1.0
+Low resolution,281512022,s,1.0
+Low resolution,205002018,one,0.0
+Low resolution,130773000,orange,1.0
+Low resolution,403020007,yes,1.0
+Low resolution,514396005,no,1.0
+Low resolution,475223001,heron,0.3
+Low resolution,515303002,unanswerable,0.0
+Low resolution,542509002,office,1.0
+Low resolution,411821001,clothes,1.0
+Low resolution,365997003,3,1.0
+Low resolution,334074002,no,1.0
+Low resolution,216006006,no,1.0
+Low resolution,548267005,no,1.0
+Low resolution,38709004,unanswerable,0.0
+Low resolution,474344003,bat,1.0
+Low resolution,356953000,2,1.0
+Low resolution,455698005,3,0.9
+Low resolution,161877017,yes,0.0
+Low resolution,83036063,poster,0.0
+Low resolution,120248013,trees,1.0
+Low resolution,115885002,no,1.0
+Low resolution,371117011,on desk,0.3
+Low resolution,160393002,yes,1.0
+Low resolution,112997003,yes,0.0
+Low resolution,45467003,no,1.0
+Low resolution,451674006,unanswerable,0.0
+Low resolution,236865001,driveway,1.0
+Low resolution,410221013,no,1.0
+Low resolution,183833001,brick,0.6
+Low resolution,458481005,,0.0
+Low resolution,41923002,none,0.0
+Low resolution,491872000,yes,1.0
+Low resolution,541783002,no,1.0
+Low resolution,246327011,brown,0.3
+Low resolution,556901001,lake,1.0
+Low resolution,153061010,unanswerable,0.3
+Low resolution,442609003,counter,0.0
+Low resolution,133923001,white,0.0
+Low resolution,484893002,sheep,1.0
+Low resolution,85568000,no,1.0
+Low resolution,33499001,2,0.3
+Low resolution,222782003,AMERICAN AMOCO GAS,0.6
+Low resolution,163057003,2,0.0
+Low resolution,131938002,no,1.0
+Low resolution,534335003,1,1.0
+Low resolution,505400003,frisbee,1.0
+Low resolution,360878000,no,0.3
+Low resolution,401539002,riding horses,0.6
+Low resolution,557564002,yes,0.6
+Low resolution,140640012,no,1.0
+Low resolution,528604019,yes,1.0
+Low resolution,441472009,snowboarding,1.0
+Low resolution,10040003,2,0.0
+Low resolution,472030002,0,1.0
+Low resolution,165752003,yes,0.3
+Low resolution,171740000,no,1.0
+Low resolution,367535000,white,0.3
+Low resolution,467022017,on table,0.6
+Low resolution,555461000,hat,1.0
+Low resolution,83036046,none,0.0
+Low resolution,543497008,brown,1.0
+Low resolution,245764002,towel,0.3
+Low resolution,219688005,no,1.0
+Low resolution,89541000,yes,1.0
+Low resolution,464682007,stripes,0.0
+Low resolution,516194008,yes,1.0
+Low resolution,125160002,yes,1.0
+Low resolution,71495001,fire extinguisher,1.0
+Low resolution,391463015,surfboard,1.0
+Low resolution,321935011,no,0.3
+Low resolution,158770007,teddy bear,0.6
+Low resolution,144635000,2,1.0
+Low resolution,407121002,keyboard,1.0
+Low resolution,103723002,no,1.0
+Low resolution,534957002,no,1.0
+Low resolution,182820012,yes,1.0
+Low resolution,62549001,person,0.0
+Low resolution,191533006,unanswerable,0.0
+Low resolution,70528001,red,1.0
+Low resolution,508985001,motorcycles,0.3
+Low resolution,400815004,black,1.0
+Low resolution,343963005,1,0.3
+Low resolution,410328005,baseball,1.0
+Low resolution,363559000,no,1.0
+Low resolution,145208012,surfing,1.0
+Low resolution,139637017,no,1.0
+Low resolution,190095002,no,1.0
+Low resolution,377730006,no,1.0
+Low resolution,442809000,no,1.0
+Low resolution,128059003,yes,1.0
+Low resolution,146825016,111 111,0.0
+Low resolution,560598008,no,1.0
+Low resolution,552153005,unanswerable,0.0
+Low resolution,551974017,beige,0.9
+Low resolution,213649004,no,1.0
+Low resolution,426259001,no,1.0
+Low resolution,20403000,teddy bear,1.0
+Low resolution,193348006,brushing teeth,1.0
+Low resolution,288847012,1,1.0
+Low resolution,171757001,night,1.0
+Low resolution,462904001,goat,0.0
+Low resolution,36484000,no,1.0
+Low resolution,403995000,no,1.0
+Low resolution,328286001,unanswerable,0.0
+Low resolution,370929000,train,1.0
+Low resolution,85007004,1,0.3
+Low resolution,14029003,yes,1.0
+Low resolution,138115000,short,0.0
+Low resolution,364592004,grass,1.0
+Low resolution,476417000,on the ground,0.3
+Low resolution,133000008,no,1.0
+Low resolution,13379005,no,1.0
+Low resolution,251065002,black,1.0
+Low resolution,34417003,yes,1.0
+Low resolution,155189001,no,1.0
+Low resolution,190767003,no,1.0
+Low resolution,204935000,sugoipix,1.0
+Low resolution,335132005,2,1.0
+Low resolution,31092001,helmet,1.0
+Low resolution,189845019,1,1.0
+Low resolution,532548005,pear,0.0
+Low resolution,23893000,baseball,1.0
+Low resolution,446117002,fruit,1.0
+Low resolution,524575003,horse,0.0
+Low resolution,450308001,not deep,0.0
+Low resolution,38726001,watch,1.0
+Low resolution,125085000,unanswerable,0.0
+Low resolution,125242000,napkin,0.6
+Low resolution,68198000,no,1.0
+Low resolution,172716001,no,0.3
+Low resolution,324595002,frisbee,1.0
+Low resolution,105737002,on the shelf,0.6
+Low resolution,509194001,No,1.0
+Low resolution,124991001,The answer is Utility work ahead,0.0
+Low resolution,85914000,asparagus,0.0
+Low resolution,235252038,3,1.0
+Low resolution,113867000,yes,1.0
+Low resolution,205101015,no,1.0
+Low resolution,415741000,no,1.0
+Low resolution,27658002,None,0.0
+Low resolution,291202000,no,0.6
+Low resolution,424879005,1,0.6
+Low resolution,270376013,white,1.0
+Low resolution,451915009,no,1.0
+Low resolution,571279011,yes,1.0
+Low resolution,214527041,yes,1.0
+Low resolution,401850004,no,1.0
+Low resolution,238291001,unanswerable,0.0
+Low resolution,570001000,no,1.0
+Low resolution,401249004,no,1.0
+Low resolution,138078000,standing still,1.0
+Low resolution,91110001,white,1.0
+Low resolution,465422002,no,1.0
+Low resolution,76765001,yes,1.0
+Low resolution,212766015,unanswerable,0.0
+Low resolution,153976001,answer: to separate lanes,0.0
+Low resolution,372706006,unanswerable,0.0
+Low resolution,470932007,garlands,0.0
+Low resolution,404687000,spiderman,0.0
+Low resolution,551315000,yes,1.0
+Low resolution,332027001,no,1.0
+Low resolution,486093000,0,1.0
+Low resolution,271785004,yes,1.0
+Low resolution,106272026,bows,0.3
+Low resolution,558528000,adidas,0.0
+Low resolution,403087003,1,1.0
+Low resolution,410493001,no,1.0
+Low resolution,481582000,no,1.0
+Low resolution,429174002,no,1.0
+Low resolution,90010005,shoe,1.0
+Low resolution,92765004,no,1.0
+Low resolution,529806002,no,1.0
+Low resolution,227901010,happy,1.0
+Low resolution,548090003,no,1.0
+Low resolution,455040001,yes,1.0
+Low resolution,60932002,black and white,1.0
+Low resolution,222054000,bus,1.0
+Low resolution,480793001,tissue box,0.0
+Blurred,100187002,no,1.0
+Blurred,278161005,unanswerable,0.0
+Blurred,134483004,no,1.0
+Blurred,117869005,yes,1.0
+Blurred,302260000,christmas,1.0
+Blurred,297944003,one,0.6
+Blurred,32364003,white,0.9
+Blurred,413522004,green,1.0
+Blurred,248069002,red,1.0
+Blurred,145824000,up,1.0
+Blurred,499727001,2,0.3
+Blurred,248767004,no,0.0
+Blurred,346214001,yellow,0.0
+Blurred,143450001,flag,1.0
+Blurred,223174004,no,1.0
+Blurred,455506003,green,1.0
+Blurred,4396000,no,1.0
+Blurred,397303002,ties,1.0
+Blurred,406647002,unanswerable,0.0
+Blurred,376667002,black,0.0
+Blurred,296065000,orange,0.0
+Blurred,470513002,kite,1.0
+Blurred,356280000,banquet,0.3
+Blurred,527906005,yes,1.0
+Blurred,480133026,clouds,0.9
+Blurred,291144002,2,1.0
+Blurred,346586006,unanswerable,0.0
+Blurred,410221015,blue,1.0
+Blurred,62198003,no,1.0
+Blurred,346107000,black smoke,0.3
+Blurred,192970004,giraffe,1.0
+Blurred,425226006,refrigerator,1.0
+Blurred,329421001,no,0.0
+Blurred,91883001,beer,1.0
+Blurred,137844000,yes,1.0
+Blurred,21604003,It has lights,0.0
+Blurred,393979001,left,1.0
+Blurred,251920004,3,0.9
+Blurred,391187000,no,1.0
+Blurred,113095008,No,1.0
+Blurred,503660001,corvus,0.3
+Blurred,455610007,red,1.0
+Blurred,442952005,no,1.0
+Blurred,564851003,trash can,1.0
+Blurred,415828008,yes,1.0
+Blurred,424554000,0,0.6
+Blurred,121611002,yes,1.0
+Blurred,311303017,Pepsi,1.0
+Blurred,31041005,wedding,1.0
+Blurred,559101000,yes,1.0
+Blurred,55395001,yes,1.0
+Blurred,538163000,1,1.0
+Blurred,445658000,2,0.6
+Blurred,50355002,airport,0.0
+Blurred,277869003,no,1.0
+Blurred,175867002,yellow,1.0
+Blurred,391392004,yes,1.0
+Blurred,6074004,blue,0.9
+Blurred,368836001,short,1.0
+Blurred,331242000,beach,0.0
+Blurred,82554002,yes,1.0
+Blurred,411282013,pepperoni,1.0
+Blurred,186240002,feeding,0.6
+Blurred,142360009,helmet,0.0
+Blurred,451120003,black,1.0
+Blurred,311304002,2,1.0
+Blurred,360512005,zebra,1.0
+Blurred,358884001,yes,1.0
+Blurred,52851005,no,1.0
+Blurred,482970002,speakers,1.0
+Blurred,552217005,glasses,1.0
+Blurred,242665003,4,0.3
+Blurred,403065008,no,1.0
+Blurred,137490000,the pigeon is on the car,0.0
+Blurred,104095004,grass,1.0
+Blurred,33104001,snow,1.0
+Blurred,516422002,newspaper,0.9
+Blurred,42190002,no,1.0
+Blurred,273551000,no,1.0
+Blurred,165009007,spring,0.3
+Blurred,14549003,looking at phone,0.6
+Blurred,55429001,2,1.0
+Blurred,564868001,black,1.0
+Blurred,330079000,landing,0.0
+Blurred,230619011,no,0.3
+Blurred,446522005,black,1.0
+Blurred,416827008,yellow,1.0
+Blurred,447194002,1,1.0
+Blurred,445561005,d-e-g-u,0.0
+Blurred,161586002,blue,0.0
+Blurred,498802001,no,1.0
+Blurred,563281001,playing,0.3
+Blurred,504378000,air show,1.0
+Blurred,238806002,Yes,1.0
+Blurred,363887008,tools,0.3
+Blurred,272241001,paso 750,1.0
+Blurred,357354002,no,0.3
+Blurred,99416010,two,1.0
+Blurred,418092001,yes,1.0
+Blurred,82229000,no,1.0
+Blurred,115776000,no,1.0
+Blurred,328530001,2,1.0
+Blurred,416968004,spring,0.3
+Blurred,200699000,one,1.0
+Blurred,140295001,2,0.0
+Blurred,301563014,skiing,1.0
+Blurred,100274002,yes,1.0
+Blurred,108651001,yellow,1.0
+Blurred,479440008,no,1.0
+Blurred,425120001,green,1.0
+Blurred,370090001,yes,1.0
+Blurred,571584021,no,0.0
+Blurred,300865002,left,1.0
+Blurred,254814008,yes,1.0
+Blurred,532159001,no,0.3
+Blurred,295440003,clear,1.0
+Blurred,528720009,no,1.0
+Blurred,391067002,salmon,1.0
+Blurred,177069001,forward,0.0
+Blurred,320944001,hanging,1.0
+Blurred,563381008,white,0.3
+Blurred,271560003,no,1.0
+Blurred,69698000,red peppers,0.0
+Blurred,473406005,no,1.0
+Blurred,375914000,metal pole,0.0
+Blurred,307993000,no,1.0
+Blurred,424174001,unanswerable,0.0
+Blurred,103035002,winter,0.6
+Blurred,76087002,no,0.0
+Blurred,140713007,0,1.0
+Blurred,494072000,Christmas,1.0
+Blurred,200047001,unanswerable,0.0
+Blurred,151877000,no,0.6
+Blurred,245701000,spectators,1.0
+Blurred,151394001,yes,1.0
+Blurred,167095000,building,1.0
+Blurred,118542000,1,1.0
+Blurred,218017001,yes,1.0
+Blurred,476233011,yes,1.0
+Blurred,562632002,yes,1.0
+Blurred,249953001,blue,0.6
+Blurred,353347007,yes,1.0
+Blurred,50125008,yes,1.0
+Blurred,90956004,skiing,1.0
+Blurred,451714000,no,0.0
+Blurred,183967001,cat,1.0
+Blurred,31878030,yes,1.0
+Blurred,20107000,orange,1.0
+Blurred,209102000,blue,1.0
+Blurred,337375001,shadow,1.0
+Blurred,12991001,she is smiling,0.0
+Blurred,513555002,yes,1.0
+Blurred,137677006,yes,0.9
+Blurred,24480000,male,1.0
+Blurred,284365005,no,1.0
+Blurred,580608004,0,1.0
+Blurred,495088023,0,1.0
+Blurred,519744004,unanswerable,0.0
+Blurred,500335000,no,1.0
+Blurred,193389004,unanswerable,0.0
+Blurred,474272002,yes,1.0
+Blurred,402233006,no,0.9
+Blurred,56248000,no,1.0
+Blurred,186821006,bus,1.0
+Blurred,355179001,wii,1.0
+Blurred,332861003,2,0.0
+Blurred,81354000,yes,1.0
+Blurred,560993002,blue,0.0
+Blurred,216516003,yes,1.0
+Blurred,263594002,None,0.0
+Blurred,156324001,yes,1.0
+Blurred,245301002,gray and white,1.0
+Blurred,16523006,no,1.0
+Blurred,369485002,bathroom,1.0
+Blurred,475890003,no,1.0
+Blurred,250608008,blue and white,0.9
+Blurred,203102001,orange,1.0
+Blurred,384661001,unanswerable,0.0
+Blurred,100438000,unanswerable,0.0
+Blurred,49731016,snow,0.3
+Blurred,395890001,no,1.0
+Blurred,42793000,no,1.0
+Blurred,326820004,yellow,1.0
+Blurred,154053000,right,1.0
+Blurred,199055005,yes,0.0
+Blurred,262531004,blue,0.0
+Blurred,114458002,no,1.0
+Blurred,376247002,no,1.0
+Blurred,38479003,no,0.3
+Blurred,469543002,two,1.0
+Blurred,514598002,surfboard,1.0
+Blurred,550287003,no,1.0
+Blurred,470909030,no,1.0
+Blurred,15338001,sunny,1.0
+Blurred,359959000,no,0.0
+Blurred,567789004,yes,1.0
+Blurred,231169002,yes,1.0
+Blurred,470909025,2,0.0
+Blurred,168781012,1,1.0
+Blurred,29020001,daytime,0.3
+Blurred,284365004,kitchen,1.0
+Blurred,54520002,broccoli,1.0
+Blurred,514668001,yes,1.0
+Blurred,285607006,sky,1.0
+Blurred,214123002,yes,1.0
+Blurred,386313004,unanswerable,0.0
+Blurred,81594000,trench coat,1.0
+Blurred,393284013,snowboarder,1.0
+Blurred,486805005,no,1.0
+Blurred,309434014,silver,1.0
+Blurred,205451004,elephant,1.0
+Blurred,131504000,no,0.0
+Blurred,278237003,0,1.0
+Blurred,315209002,white,1.0
+Blurred,260261009,two,0.6
+Blurred,44802013,no,1.0
+Blurred,27662005,1,1.0
+Blurred,532463000,5,1.0
+Blurred,428357005,planes,1.0
+Blurred,350107000,yes,1.0
+Blurred,548014003,glasses,1.0
+Blurred,482626000,brown,1.0
+Blurred,281512022,s,1.0
+Blurred,205002018,1,0.0
+Blurred,130773000,orange,1.0
+Blurred,403020007,yes,1.0
+Blurred,514396005,yes,1.0
+Blurred,475223001,sandpiper,0.0
+Blurred,515303002,no,0.3
+Blurred,542509002,office,1.0
+Blurred,411821001,clothes,1.0
+Blurred,365997003,3,1.0
+Blurred,334074002,no,1.0
+Blurred,216006006,no,1.0
+Blurred,548267005,no,1.0
+Blurred,38709004,unanswerable,0.0
+Blurred,474344003,bat,1.0
+Blurred,356953000,two,1.0
+Blurred,455698005,2,1.0
+Blurred,161877017,yes,0.0
+Blurred,83036063,poster,0.0
+Blurred,120248013,trees,1.0
+Blurred,115885002,no,1.0
+Blurred,371117011,on desk,0.3
+Blurred,160393002,yes,1.0
+Blurred,112997003,yes,0.0
+Blurred,45467003,no,1.0
+Blurred,451674006,unanswerable,0.0
+Blurred,236865001,driveway,1.0
+Blurred,410221013,no,1.0
+Blurred,183833001,brick,0.6
+Blurred,458481005,,0.0
+Blurred,41923002,none,0.0
+Blurred,491872000,yes,1.0
+Blurred,541783002,no,1.0
+Blurred,246327011,brown,0.3
+Blurred,556901001,lake,1.0
+Blurred,153061010,unanswerable,0.3
+Blurred,442609003,counter,0.0
+Blurred,133923001,white,0.0
+Blurred,484893002,sheep,1.0
+Blurred,85568000,no,1.0
+Blurred,33499001,2,0.3
+Blurred,222782003,AMERICAN AMOCO GAS,0.6
+Blurred,163057003,2,0.0
+Blurred,131938002,yes,0.3
+Blurred,534335003,1,1.0
+Blurred,505400003,frisbee,1.0
+Blurred,360878000,no,0.3
+Blurred,401539002,riding horses,0.6
+Blurred,557564002,yes,0.6
+Blurred,140640012,no,1.0
+Blurred,528604019,yes,1.0
+Blurred,441472009,snowboarding,1.0
+Blurred,10040003,2,0.0
+Blurred,472030002,0,1.0
+Blurred,165752003,yes,0.3
+Blurred,171740000,no,1.0
+Blurred,367535000,white,0.3
+Blurred,467022017,on the table,0.6
+Blurred,555461000,hat,1.0
+Blurred,83036046,None,0.0
+Blurred,543497008,brown,1.0
+Blurred,245764002,towel,0.3
+Blurred,219688005,no,1.0
+Blurred,89541000,yes,1.0
+Blurred,464682007,stripes,0.0
+Blurred,516194008,yes,1.0
+Blurred,125160002,yes,1.0
+Blurred,71495001,fire extinguisher,1.0
+Blurred,391463015,surfboard,1.0
+Blurred,321935011,no,0.3
+Blurred,158770007,teddy bear,0.6
+Blurred,144635000,2,1.0
+Blurred,407121002,keyboard,1.0
+Blurred,103723002,no,1.0
+Blurred,534957002,no,1.0
+Blurred,182820012,no,0.0
+Blurred,62549001,glove,0.9
+Blurred,191533006,unanswerable,0.0
+Blurred,70528001,red,1.0
+Blurred,508985001,motorcycles,0.3
+Blurred,400815004,black,1.0
+Blurred,343963005,1,0.3
+Blurred,410328005,baseball,1.0
+Blurred,363559000,no,1.0
+Blurred,145208012,surfing,1.0
+Blurred,139637017,unanswerable,0.0
+Blurred,190095002,no,1.0
+Blurred,377730006,no,1.0
+Blurred,442809000,unanswerable,0.0
+Blurred,128059003,yes,1.0
+Blurred,146825016,12345678,0.0
+Blurred,560598008,no,1.0
+Blurred,552153005,unanswerable,0.0
+Blurred,551974017,beige,0.9
+Blurred,213649004,no,1.0
+Blurred,426259001,no,1.0
+Blurred,20403000,teddy bear,1.0
+Blurred,193348006,brushing teeth,1.0
+Blurred,288847012,1,1.0
+Blurred,171757001,night,1.0
+Blurred,462904001,goat,0.0
+Blurred,36484000,no,1.0
+Blurred,403995000,no,1.0
+Blurred,328286001,unanswerable,0.0
+Blurred,370929000,train,1.0
+Blurred,85007004,2,1.0
+Blurred,14029003,yes,1.0
+Blurred,138115000,short,0.0
+Blurred,364592004,grass,1.0
+Blurred,476417000,bamboo,0.0
+Blurred,133000008,no,1.0
+Blurred,13379005,no,1.0
+Blurred,251065002,black,1.0
+Blurred,34417003,yes,1.0
+Blurred,155189001,no,1.0
+Blurred,190767003,no,1.0
+Blurred,204935000,sugoipix,1.0
+Blurred,335132005,2,1.0
+Blurred,31092001,helmet,1.0
+Blurred,189845019,1,1.0
+Blurred,532548005,pear,0.0
+Blurred,23893000,baseball,1.0
+Blurred,446117002,fruit,1.0
+Blurred,524575003,horse,0.0
+Blurred,450308001,not deep,0.0
+Blurred,38726001,unanswerable,0.0
+Blurred,125085000,unanswerable,0.0
+Blurred,125242000,paper,1.0
+Blurred,68198000,no,1.0
+Blurred,172716001,no,0.3
+Blurred,324595002,frisbee,1.0
+Blurred,105737002,on the shelf,0.6
+Blurred,509194001,No,1.0
+Blurred,124991001,utility work ahead,1.0
+Blurred,85914000,broccoli,1.0
+Blurred,235252038,3,1.0
+Blurred,113867000,yes,1.0
+Blurred,205101015,no,1.0
+Blurred,415741000,unanswerable,0.0
+Blurred,27658002,None,0.0
+Blurred,291202000,no,0.6
+Blurred,424879005,1,0.6
+Blurred,270376013,white,1.0
+Blurred,451915009,no,1.0
+Blurred,571279011,yes,1.0
+Blurred,214527041,yes,1.0
+Blurred,401850004,no,1.0
+Blurred,238291001,unanswerable,0.0
+Blurred,570001000,no,1.0
+Blurred,401249004,no,1.0
+Blurred,138078000,standing still,1.0
+Blurred,91110001,white,1.0
+Blurred,465422002,no,1.0
+Blurred,76765001,yes,1.0
+Blurred,212766015,unanswerable,0.0
+Blurred,153976001,parking,1.0
+Blurred,372706006,unanswerable,0.0
+Blurred,470932007,garlands,0.0
+Blurred,404687000,superman,0.0
+Blurred,551315000,yes,1.0
+Blurred,332027001,no,1.0
+Blurred,486093000,2,0.0
+Blurred,271785004,yes,1.0
+Blurred,106272026,bows,0.3
+Blurred,558528000,adidas,0.0
+Blurred,403087003,1,1.0
+Blurred,410493001,no,1.0
+Blurred,481582000,unanswerable,0.0
+Blurred,429174002,no,1.0
+Blurred,90010005,shoe,1.0
+Blurred,92765004,no,1.0
+Blurred,529806002,no,1.0
+Blurred,227901010,unanswerable,0.0
+Blurred,548090003,no,1.0
+Blurred,455040001,yes,1.0
+Blurred,60932002,black and white,1.0
+Blurred,222054000,bus,1.0
+Blurred,480793001,tissue box,0.0

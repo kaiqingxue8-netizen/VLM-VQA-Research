@@ -1,0 +1,20 @@
+[
+    {
+        "condition": "Original",
+        "total_examples": 400,
+        "vqa_accuracy_percent": 77.78,
+        "change_from_original_percentage_points": 0.0
+    },
+    {
+        "condition": "Low resolution",
+        "total_examples": 400,
+        "vqa_accuracy_percent": 72.52,
+        "change_from_original_percentage_points": -5.25
+    },
+    {
+        "condition": "Blurred",
+        "total_examples": 400,
+        "vqa_accuracy_percent": 72.28,
+        "change_from_original_percentage_points": -5.5
+    }
+]

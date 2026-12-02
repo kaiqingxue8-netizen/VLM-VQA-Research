@@ -1,0 +1,6 @@
+question_id,image_id,question,prediction,normalized_prediction,reference_answers,vqa_accuracy,inference_time_seconds
+100187002,100187,Is it daytime?,"The image does not provide any information about the time of day, so it is not possible to determine if it is daytime or not.",image does not provide any information about time of day so it is not possible to determine if it is daytime or not,"[""no"", ""no"", ""no"", ""no"", ""no"", ""no"", ""no"", ""no"", ""no"", ""no""]",0.0,10.9737
+278161005,278161,Is there another bus behind this one?,"Yes, there is another bus behind this one.",yes there is another bus behind this 1,"[""no"", ""no"", ""no"", ""no"", ""no"", ""no"", ""no"", ""no"", ""no"", ""no""]",0.0,5.6418
+134483004,134483,Is the light on?,"No, the light is off.",no light is off,"[""yes"", ""yes"", ""no"", ""yes"", ""yes"", ""no"", ""yes"", ""no"", ""no"", ""yes""]",0.0,5.4643
+117869005,117869,Is this a zoo?,Yes,yes,"[""no"", ""yes"", ""yes"", ""yes"", ""yes"", ""yes"", ""yes"", ""yes"", ""no"", ""yes""]",1.0,5.0891
+302260000,302260,What holiday is the dog's hat for?,Christmas,christmas,"[""christmas"", ""christmas"", ""christmas"", ""christmas"", ""christmas"", ""christmas"", ""christmas"", ""christmas"", ""christmas"", ""christmas""]",1.0,6.7802

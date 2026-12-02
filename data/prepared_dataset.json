@@ -1,0 +1,7602 @@
+[
+  {
+    "question_id": 100187002,
+    "image_id": 100187,
+    "image": "data/images/COCO_val2014_000000100187.jpg",
+    "question": "Is it daytime?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 278161005,
+    "image_id": 278161,
+    "image": "data/images/COCO_val2014_000000278161.jpg",
+    "question": "Is there another bus behind this one?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 134483004,
+    "image_id": 134483,
+    "image": "data/images/COCO_val2014_000000134483.jpg",
+    "question": "Is the light on?",
+    "answers": [
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 117869005,
+    "image_id": 117869,
+    "image": "data/images/COCO_val2014_000000117869.jpg",
+    "question": "Is this a zoo?",
+    "answers": [
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 302260000,
+    "image_id": 302260,
+    "image": "data/images/COCO_val2014_000000302260.jpg",
+    "question": "What holiday is the dog's hat for?",
+    "answers": [
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas"
+    ],
+    "multiple_choice_answer": "christmas"
+  },
+  {
+    "question_id": 297944003,
+    "image_id": 297944,
+    "image": "data/images/COCO_val2014_000000297944.jpg",
+    "question": "How many shrubs are in the yard?",
+    "answers": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "3",
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "multiple_choice_answer": "0"
+  },
+  {
+    "question_id": 32364003,
+    "image_id": 32364,
+    "image": "data/images/COCO_val2014_000000032364.jpg",
+    "question": "What color is her dress?",
+    "answers": [
+      "gray",
+      "brown",
+      "gray",
+      "blue",
+      "not dress",
+      "white",
+      "gray",
+      "gray and black",
+      "white",
+      "white"
+    ],
+    "multiple_choice_answer": "gray"
+  },
+  {
+    "question_id": 413522004,
+    "image_id": 413522,
+    "image": "data/images/COCO_val2014_000000413522.jpg",
+    "question": "What color jacket is the person on the left wearing?",
+    "answers": [
+      "yellow",
+      "green",
+      "green",
+      "blue",
+      "green",
+      "green",
+      "green",
+      "blue",
+      "yellow",
+      "green"
+    ],
+    "multiple_choice_answer": "green"
+  },
+  {
+    "question_id": 248069002,
+    "image_id": 248069,
+    "image": "data/images/COCO_val2014_000000248069.jpg",
+    "question": "What color shoes is the girl wearing?",
+    "answers": [
+      "red",
+      "red and yellow",
+      "black",
+      "red and yellow",
+      "red",
+      "red",
+      "red and yellow",
+      "red",
+      "red and yellow",
+      "red"
+    ],
+    "multiple_choice_answer": "red"
+  },
+  {
+    "question_id": 145824000,
+    "image_id": 145824,
+    "image": "data/images/COCO_val2014_000000145824.jpg",
+    "question": "Is the skier going up or down the hill?",
+    "answers": [
+      "up",
+      "up",
+      "up",
+      "up",
+      "up",
+      "up",
+      "up",
+      "up",
+      "up",
+      "up"
+    ],
+    "multiple_choice_answer": "up"
+  },
+  {
+    "question_id": 499727001,
+    "image_id": 499727,
+    "image": "data/images/COCO_val2014_000000499727.jpg",
+    "question": "How many kites have legs?",
+    "answers": [
+      "3",
+      "3",
+      "3",
+      "3",
+      "3",
+      "3",
+      "3",
+      "3",
+      "2",
+      "3"
+    ],
+    "multiple_choice_answer": "3"
+  },
+  {
+    "question_id": 248767004,
+    "image_id": 248767,
+    "image": "data/images/COCO_val2014_000000248767.jpg",
+    "question": "Do pedestrians have the right of way crossing the street, at the time of the photo?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "it depends on direction there is walk and don't walk icon",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 346214001,
+    "image_id": 346214,
+    "image": "data/images/COCO_val2014_000000346214.jpg",
+    "question": "What color is the seahorse?",
+    "answers": [
+      "yellow and orange",
+      "yellow and orange",
+      "orange and yellow",
+      "gray",
+      "orange",
+      "red and yellow",
+      "orange and yellow",
+      "orange",
+      "yellow and red",
+      "yellow and orange"
+    ],
+    "multiple_choice_answer": "yellow and orange"
+  },
+  {
+    "question_id": 143450001,
+    "image_id": 143450,
+    "image": "data/images/COCO_val2014_000000143450.jpg",
+    "question": "What is stuck in the cake?",
+    "answers": [
+      "american flag",
+      "flag",
+      "flags",
+      "toothpick flag",
+      "flag",
+      "flag",
+      "flag",
+      "flag toothpick",
+      "american flag",
+      "flag"
+    ],
+    "multiple_choice_answer": "flag"
+  },
+  {
+    "question_id": 223174004,
+    "image_id": 223174,
+    "image": "data/images/COCO_val2014_000000223174.jpg",
+    "question": "Is the zebra grazing?",
+    "answers": [
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 455506003,
+    "image_id": 455506,
+    "image": "data/images/COCO_val2014_000000455506.jpg",
+    "question": "What color is the disk?",
+    "answers": [
+      "green",
+      "green and red",
+      "green",
+      "green/black/red",
+      "green",
+      "green",
+      "green",
+      "green",
+      "green",
+      "green"
+    ],
+    "multiple_choice_answer": "green"
+  },
+  {
+    "question_id": 4396000,
+    "image_id": 4396,
+    "image": "data/images/COCO_val2014_000000004396.jpg",
+    "question": "Is the bear wearing shoes?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 397303002,
+    "image_id": 397303,
+    "image": "data/images/COCO_val2014_000000397303.jpg",
+    "question": "What is the man making?",
+    "answers": [
+      "ties",
+      "nothing",
+      "ties",
+      "tie",
+      "ties",
+      "ties",
+      "ties",
+      "neckties",
+      "ties",
+      "nothing"
+    ],
+    "multiple_choice_answer": "ties"
+  },
+  {
+    "question_id": 406647002,
+    "image_id": 406647,
+    "image": "data/images/COCO_val2014_000000406647.jpg",
+    "question": "What does the yellow sign say?",
+    "answers": [
+      "can't tell",
+      "ped xing",
+      "ped xing",
+      "ped xing",
+      "ped xing",
+      "ped xing",
+      "pending",
+      "pedestrian crossing",
+      "pedestrian crossing",
+      "ped xing"
+    ],
+    "multiple_choice_answer": "ped xing"
+  },
+  {
+    "question_id": 376667002,
+    "image_id": 376667,
+    "image": "data/images/COCO_val2014_000000376667.jpg",
+    "question": "What color are the stripes?",
+    "answers": [
+      "white",
+      "white",
+      "white",
+      "white",
+      "white",
+      "white",
+      "blue",
+      "white",
+      "black and white",
+      "white"
+    ],
+    "multiple_choice_answer": "white"
+  },
+  {
+    "question_id": 296065000,
+    "image_id": 296065,
+    "image": "data/images/COCO_val2014_000000296065.jpg",
+    "question": "What color are the bar stools?",
+    "answers": [
+      "oak",
+      "green",
+      "green",
+      "green",
+      "green",
+      "green",
+      "green",
+      "green",
+      "green",
+      "green"
+    ],
+    "multiple_choice_answer": "green"
+  },
+  {
+    "question_id": 470513002,
+    "image_id": 470513,
+    "image": "data/images/COCO_val2014_000000470513.jpg",
+    "question": "What are the cables attached to that is out of the picture?",
+    "answers": [
+      "plane",
+      "kite",
+      "parasail",
+      "kite",
+      "windsail",
+      "sail of some sort",
+      "kite",
+      "parasail",
+      "kite",
+      "kite"
+    ],
+    "multiple_choice_answer": "kite"
+  },
+  {
+    "question_id": 356280000,
+    "image_id": 356280,
+    "image": "data/images/COCO_val2014_000000356280.jpg",
+    "question": "What kind of event is this?",
+    "answers": [
+      "meeting",
+      "banquet",
+      "wake",
+      "conference",
+      "dinner",
+      "lunch",
+      "conference",
+      "conference",
+      "conference",
+      "conference"
+    ],
+    "multiple_choice_answer": "conference"
+  },
+  {
+    "question_id": 527906005,
+    "image_id": 527906,
+    "image": "data/images/COCO_val2014_000000527906.jpg",
+    "question": "Has this item been bitten?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 480133026,
+    "image_id": 480133,
+    "image": "data/images/COCO_val2014_000000480133.jpg",
+    "question": "What is in the sky?",
+    "answers": [
+      "planes",
+      "planes",
+      "planes",
+      "planes",
+      "clouds",
+      "planes",
+      "clouds",
+      "clouds",
+      "fighter planes",
+      "airplanes"
+    ],
+    "multiple_choice_answer": "planes"
+  },
+  {
+    "question_id": 291144002,
+    "image_id": 291144,
+    "image": "data/images/COCO_val2014_000000291144.jpg",
+    "question": "How many meters are in the photo?",
+    "answers": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "multiple_choice_answer": "2"
+  },
+  {
+    "question_id": 346586006,
+    "image_id": 346586,
+    "image": "data/images/COCO_val2014_000000346586.jpg",
+    "question": "What brand is the remote control?",
+    "answers": [
+      "toshiba",
+      "sony",
+      "sharp",
+      "verizon",
+      "lg",
+      "comcast",
+      "rca",
+      "lg",
+      "trees",
+      "rca"
+    ],
+    "multiple_choice_answer": "lg"
+  },
+  {
+    "question_id": 410221015,
+    "image_id": 410221,
+    "image": "data/images/COCO_val2014_000000410221.jpg",
+    "question": "What color is the sky?",
+    "answers": [
+      "blue",
+      "blue",
+      "blue",
+      "blue",
+      "blue",
+      "blue",
+      "blue",
+      "blue",
+      "blue",
+      "blue"
+    ],
+    "multiple_choice_answer": "blue"
+  },
+  {
+    "question_id": 62198003,
+    "image_id": 62198,
+    "image": "data/images/COCO_val2014_000000062198.jpg",
+    "question": "Is he wearing a hat?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 346107000,
+    "image_id": 346107,
+    "image": "data/images/COCO_val2014_000000346107.jpg",
+    "question": "What is the substance coming out of the top of the machine?",
+    "answers": [
+      "smoke",
+      "smoke",
+      "smoke",
+      "smoke",
+      "black smoke",
+      "smoke",
+      "smoke",
+      "smoke",
+      "smoke",
+      "smoke"
+    ],
+    "multiple_choice_answer": "smoke"
+  },
+  {
+    "question_id": 192970004,
+    "image_id": 192970,
+    "image": "data/images/COCO_val2014_000000192970.jpg",
+    "question": "What has spots?",
+    "answers": [
+      "giraffe",
+      "giraffe",
+      "giraffe",
+      "giraffe",
+      "giraffe",
+      "giraffes",
+      "giraffe",
+      "giraffes",
+      "giraffes",
+      "giraffe"
+    ],
+    "multiple_choice_answer": "giraffe"
+  },
+  {
+    "question_id": 425226006,
+    "image_id": 425226,
+    "image": "data/images/COCO_val2014_000000425226.jpg",
+    "question": "What kitchen appliance are they using?",
+    "answers": [
+      "refrigerator",
+      "fridge",
+      "refrigerator",
+      "fridge",
+      "refrigerator",
+      "fridge",
+      "refrigerator",
+      "refrigerator",
+      "fridge",
+      "fridge"
+    ],
+    "multiple_choice_answer": "fridge"
+  },
+  {
+    "question_id": 329421001,
+    "image_id": 329421,
+    "image": "data/images/COCO_val2014_000000329421.jpg",
+    "question": "Are the benches attached to the table?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 91883001,
+    "image_id": 91883,
+    "image": "data/images/COCO_val2014_000000091883.jpg",
+    "question": "What is in the bottles?",
+    "answers": [
+      "beer",
+      "beer",
+      "beverage",
+      "beer",
+      "beer",
+      "beer",
+      "sauce",
+      "beer",
+      "beer",
+      "bear"
+    ],
+    "multiple_choice_answer": "beer"
+  },
+  {
+    "question_id": 137844000,
+    "image_id": 137844,
+    "image": "data/images/COCO_val2014_000000137844.jpg",
+    "question": "Is it sunny?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 21604003,
+    "image_id": 21604,
+    "image": "data/images/COCO_val2014_000000021604.jpg",
+    "question": "What's unusual about his tie?",
+    "answers": [
+      "lights",
+      "tie is lit up",
+      "color",
+      "lights up",
+      "it lights up",
+      "lights",
+      "lights",
+      "lights",
+      "lights up",
+      "has lights"
+    ],
+    "multiple_choice_answer": "lights"
+  },
+  {
+    "question_id": 393979001,
+    "image_id": 393979,
+    "image": "data/images/COCO_val2014_000000393979.jpg",
+    "question": "Which direction are the zebras walking?",
+    "answers": [
+      "west",
+      "left",
+      "left",
+      "left",
+      "left",
+      "left",
+      "left",
+      "left",
+      "left",
+      "left"
+    ],
+    "multiple_choice_answer": "left"
+  },
+  {
+    "question_id": 251920004,
+    "image_id": 251920,
+    "image": "data/images/COCO_val2014_000000251920.jpg",
+    "question": "How many pizza's are on the stove?",
+    "answers": [
+      "3",
+      "2",
+      "2",
+      "2",
+      "2",
+      "3",
+      "6",
+      "4",
+      "3",
+      "2"
+    ],
+    "multiple_choice_answer": "2"
+  },
+  {
+    "question_id": 391187000,
+    "image_id": 391187,
+    "image": "data/images/COCO_val2014_000000391187.jpg",
+    "question": "Is the bus green?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 113095008,
+    "image_id": 113095,
+    "image": "data/images/COCO_val2014_000000113095.jpg",
+    "question": "Is the skateboarder wearing any safety equipment?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 503660001,
+    "image_id": 503660,
+    "image": "data/images/COCO_val2014_000000503660.jpg",
+    "question": "What is the scientific name of the animal shown?",
+    "answers": [
+      "bird",
+      "crow",
+      "bird",
+      "bird",
+      "black crow",
+      "song birds",
+      "corvus",
+      "don't know",
+      "bird",
+      "corvus corax"
+    ],
+    "multiple_choice_answer": "bird"
+  },
+  {
+    "question_id": 455610007,
+    "image_id": 455610,
+    "image": "data/images/COCO_val2014_000000455610.jpg",
+    "question": "What color is the motorcycle in the front?",
+    "answers": [
+      "red",
+      "red",
+      "red",
+      "red",
+      "red and green",
+      "red green and blue",
+      "red",
+      "red",
+      "red",
+      "red"
+    ],
+    "multiple_choice_answer": "red"
+  },
+  {
+    "question_id": 442952005,
+    "image_id": 442952,
+    "image": "data/images/COCO_val2014_000000442952.jpg",
+    "question": "Is this the beach?",
+    "answers": [
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 564851003,
+    "image_id": 564851,
+    "image": "data/images/COCO_val2014_000000564851.jpg",
+    "question": "What is the object on the left?",
+    "answers": [
+      "toilet",
+      "trash cans",
+      "trash can",
+      "garbage can",
+      "toilet",
+      "trash can",
+      "trash can",
+      "trash can",
+      "trash bin",
+      "garbage can"
+    ],
+    "multiple_choice_answer": "trash can"
+  },
+  {
+    "question_id": 415828008,
+    "image_id": 415828,
+    "image": "data/images/COCO_val2014_000000415828.jpg",
+    "question": "Are there leaves on the trees?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 424554000,
+    "image_id": 424554,
+    "image": "data/images/COCO_val2014_000000424554.jpg",
+    "question": "How many cars are parked?",
+    "answers": [
+      "1",
+      "0",
+      "0",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "multiple_choice_answer": "1"
+  },
+  {
+    "question_id": 121611002,
+    "image_id": 121611,
+    "image": "data/images/COCO_val2014_000000121611.jpg",
+    "question": "Is this an open floor plan?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 311303017,
+    "image_id": 311303,
+    "image": "data/images/COCO_val2014_000000311303.jpg",
+    "question": "What kind of drink is in the glass?",
+    "answers": [
+      "pepsi",
+      "soda",
+      "pepsi",
+      "pepsi",
+      "pepsi",
+      "paper cup",
+      "pepsi",
+      "pepsi",
+      "pepsi",
+      "pepsi"
+    ],
+    "multiple_choice_answer": "pepsi"
+  },
+  {
+    "question_id": 31041005,
+    "image_id": 31041,
+    "image": "data/images/COCO_val2014_000000031041.jpg",
+    "question": "What are they celebrating?",
+    "answers": [
+      "wedding",
+      "wedding",
+      "wedding",
+      "wedding",
+      "wedding",
+      "wedding",
+      "wedding",
+      "wedding",
+      "wedding",
+      "wedding"
+    ],
+    "multiple_choice_answer": "wedding"
+  },
+  {
+    "question_id": 559101000,
+    "image_id": 559101,
+    "image": "data/images/COCO_val2014_000000559101.jpg",
+    "question": "Is this room a kitchen?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "could be",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 55395001,
+    "image_id": 55395,
+    "image": "data/images/COCO_val2014_000000055395.jpg",
+    "question": "Are there figures in the background?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 538163000,
+    "image_id": 538163,
+    "image": "data/images/COCO_val2014_000000538163.jpg",
+    "question": "How many blondes in the photo?",
+    "answers": [
+      "1",
+      "2",
+      "1",
+      "2",
+      "1",
+      "1",
+      "1",
+      "1",
+      "2",
+      "1"
+    ],
+    "multiple_choice_answer": "1"
+  },
+  {
+    "question_id": 445658000,
+    "image_id": 445658,
+    "image": "data/images/COCO_val2014_000000445658.jpg",
+    "question": "How many outlets are there?",
+    "answers": [
+      "1",
+      "3",
+      "4",
+      "3",
+      "4",
+      "2",
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "multiple_choice_answer": "3"
+  },
+  {
+    "question_id": 50355002,
+    "image_id": 50355,
+    "image": "data/images/COCO_val2014_000000050355.jpg",
+    "question": "Where is this?",
+    "answers": [
+      "tollbooth",
+      "tollbooth",
+      "tollbooth",
+      "toll road",
+      "toll road",
+      "toll pay station",
+      "tollbooth",
+      "tollbooth",
+      "tollbooth",
+      "customs"
+    ],
+    "multiple_choice_answer": "tollbooth"
+  },
+  {
+    "question_id": 277869003,
+    "image_id": 277869,
+    "image": "data/images/COCO_val2014_000000277869.jpg",
+    "question": "Is this a delivery truck?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 175867002,
+    "image_id": 175867,
+    "image": "data/images/COCO_val2014_000000175867.jpg",
+    "question": "What color is the traffic light?",
+    "answers": [
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow"
+    ],
+    "multiple_choice_answer": "yellow"
+  },
+  {
+    "question_id": 391392004,
+    "image_id": 391392,
+    "image": "data/images/COCO_val2014_000000391392.jpg",
+    "question": "Is there a stop sign behind the vehicle?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 6074004,
+    "image_id": 6074,
+    "image": "data/images/COCO_val2014_000000006074.jpg",
+    "question": "What color is the vehicle facing left?",
+    "answers": [
+      "blue and white",
+      "blue and white",
+      "blue",
+      "blue",
+      "blue",
+      "blue and white",
+      "blue and white",
+      "blue and white",
+      "blue/white",
+      "blue and white"
+    ],
+    "multiple_choice_answer": "blue and white"
+  },
+  {
+    "question_id": 368836001,
+    "image_id": 368836,
+    "image": "data/images/COCO_val2014_000000368836.jpg",
+    "question": "What type of hairstyle does this man have?",
+    "answers": [
+      "buzz cut",
+      "short",
+      "short",
+      "shaven",
+      "short hair",
+      "short",
+      "close cropped",
+      "bowl cut",
+      "regular",
+      "short"
+    ],
+    "multiple_choice_answer": "short"
+  },
+  {
+    "question_id": 331242000,
+    "image_id": 331242,
+    "image": "data/images/COCO_val2014_000000331242.jpg",
+    "question": "Where is the horse's rider?",
+    "answers": [
+      "on beach",
+      "in front of him",
+      "front of horse",
+      "on beach",
+      "taking rest",
+      "not on horse",
+      "in front of horse",
+      "in front",
+      "in front of horse",
+      "walking"
+    ],
+    "multiple_choice_answer": "in front of horse"
+  },
+  {
+    "question_id": 82554002,
+    "image_id": 82554,
+    "image": "data/images/COCO_val2014_000000082554.jpg",
+    "question": "Is the pizza pie on a plate?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 411282013,
+    "image_id": 411282,
+    "image": "data/images/COCO_val2014_000000411282.jpg",
+    "question": "What type of pizza is that?",
+    "answers": [
+      "veggie",
+      "pepperoni",
+      "pepperoni",
+      "margherita",
+      "pepperoni",
+      "pepperoni",
+      "pepperoni",
+      "pepperoni and cheese",
+      "tomato",
+      "veggie"
+    ],
+    "multiple_choice_answer": "pepperoni"
+  },
+  {
+    "question_id": 186240002,
+    "image_id": 186240,
+    "image": "data/images/COCO_val2014_000000186240.jpg",
+    "question": "What is the man doing?",
+    "answers": [
+      "feeding",
+      "gathering hay",
+      "feeding elephant",
+      "feeding elephants",
+      "feeding elephants",
+      "feeding elephants",
+      "feeding",
+      "feeding elephants",
+      "feeding elephants",
+      "feeding elephants"
+    ],
+    "multiple_choice_answer": "feeding elephants"
+  },
+  {
+    "question_id": 142360009,
+    "image_id": 142360,
+    "image": "data/images/COCO_val2014_000000142360.jpg",
+    "question": "What is on the skateboarders head?",
+    "answers": [
+      "nothing",
+      "hood",
+      "hood",
+      "hood",
+      "hoodie",
+      "hood",
+      "hood",
+      "hood",
+      "hood",
+      "hoodie"
+    ],
+    "multiple_choice_answer": "hood"
+  },
+  {
+    "question_id": 451120003,
+    "image_id": 451120,
+    "image": "data/images/COCO_val2014_000000451120.jpg",
+    "question": "What color is the border of the whiteboard in the background?",
+    "answers": [
+      "black",
+      "dark brown",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black"
+    ],
+    "multiple_choice_answer": "black"
+  },
+  {
+    "question_id": 311304002,
+    "image_id": 311304,
+    "image": "data/images/COCO_val2014_000000311304.jpg",
+    "question": "How many plates are there?",
+    "answers": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "multiple_choice_answer": "2"
+  },
+  {
+    "question_id": 360512005,
+    "image_id": 360512,
+    "image": "data/images/COCO_val2014_000000360512.jpg",
+    "question": "What animal is in the picture?",
+    "answers": [
+      "zebra",
+      "zebra",
+      "zebra",
+      "zebra",
+      "zebra",
+      "zebra",
+      "zebra",
+      "zebra",
+      "zebra",
+      "zebra"
+    ],
+    "multiple_choice_answer": "zebra"
+  },
+  {
+    "question_id": 358884001,
+    "image_id": 358884,
+    "image": "data/images/COCO_val2014_000000358884.jpg",
+    "question": "Is this an ad?",
+    "answers": [
+      "yes",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "yes",
+      "no",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 52851005,
+    "image_id": 52851,
+    "image": "data/images/COCO_val2014_000000052851.jpg",
+    "question": "Is this easy terrain to hike?",
+    "answers": [
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 482970002,
+    "image_id": 482970,
+    "image": "data/images/COCO_val2014_000000482970.jpg",
+    "question": "What are the figures on the left side of the computer screen called?",
+    "answers": [
+      "icons",
+      "icons",
+      "speakers",
+      "icons",
+      "icons",
+      "speakers",
+      "icons",
+      "speakers",
+      "speakers",
+      "icons"
+    ],
+    "multiple_choice_answer": "icons"
+  },
+  {
+    "question_id": 552217005,
+    "image_id": 552217,
+    "image": "data/images/COCO_val2014_000000552217.jpg",
+    "question": "What is on the night stand in front of the alarm clock?",
+    "answers": [
+      "glasses",
+      "eyeglasses",
+      "glasses",
+      "eyeglasses",
+      "eyeglasses",
+      "glasses",
+      "eyeglasses",
+      "clock radio",
+      "eyeglasses",
+      "glasses"
+    ],
+    "multiple_choice_answer": "eyeglasses"
+  },
+  {
+    "question_id": 242665003,
+    "image_id": 242665,
+    "image": "data/images/COCO_val2014_000000242665.jpg",
+    "question": "How many remotes are black?",
+    "answers": [
+      "5",
+      "5",
+      "3",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "4",
+      "5"
+    ],
+    "multiple_choice_answer": "5"
+  },
+  {
+    "question_id": 403065008,
+    "image_id": 403065,
+    "image": "data/images/COCO_val2014_000000403065.jpg",
+    "question": "Are there trees in the background?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "0",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 137490000,
+    "image_id": 137490,
+    "image": "data/images/COCO_val2014_000000137490.jpg",
+    "question": "What is unusual about this picture?",
+    "answers": [
+      "bird on door handle",
+      "bird",
+      "bird on door handle",
+      "bird on door",
+      "bird",
+      "bird on handle",
+      "pigeon on handle of car",
+      "bird sitting on door handle",
+      "bird",
+      "bird on handle"
+    ],
+    "multiple_choice_answer": "bird"
+  },
+  {
+    "question_id": 104095004,
+    "image_id": 104095,
+    "image": "data/images/COCO_val2014_000000104095.jpg",
+    "question": "What is the cow eating?",
+    "answers": [
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass"
+    ],
+    "multiple_choice_answer": "grass"
+  },
+  {
+    "question_id": 33104001,
+    "image_id": 33104,
+    "image": "data/images/COCO_val2014_000000033104.jpg",
+    "question": "What is on the ground?",
+    "answers": [
+      "snow",
+      "snow",
+      "snow",
+      "snow",
+      "ice",
+      "snow",
+      "snow",
+      "snow",
+      "snow",
+      "snow"
+    ],
+    "multiple_choice_answer": "snow"
+  },
+  {
+    "question_id": 516422002,
+    "image_id": 516422,
+    "image": "data/images/COCO_val2014_000000516422.jpg",
+    "question": "What are the couple looking at?",
+    "answers": [
+      "newspapers",
+      "paper",
+      "newspaper",
+      "newspapers",
+      "reading material",
+      "newspapers",
+      "newspapers",
+      "newspapers",
+      "newspaper",
+      "newspaper"
+    ],
+    "multiple_choice_answer": "newspapers"
+  },
+  {
+    "question_id": 42190002,
+    "image_id": 42190,
+    "image": "data/images/COCO_val2014_000000042190.jpg",
+    "question": "Will the person drown if he falls off?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 273551000,
+    "image_id": 273551,
+    "image": "data/images/COCO_val2014_000000273551.jpg",
+    "question": "Is there a forest in the foreground from the flags?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 165009007,
+    "image_id": 165009,
+    "image": "data/images/COCO_val2014_000000165009.jpg",
+    "question": "What season is this?",
+    "answers": [
+      "not sure",
+      "summer",
+      "summer",
+      "summer",
+      "summer",
+      "summer",
+      "summer",
+      "summer",
+      "summer",
+      "spring"
+    ],
+    "multiple_choice_answer": "summer"
+  },
+  {
+    "question_id": 14549003,
+    "image_id": 14549,
+    "image": "data/images/COCO_val2014_000000014549.jpg",
+    "question": "What is the person doing?",
+    "answers": [
+      "texting",
+      "texting",
+      "using phone",
+      "on phone",
+      "looking at phone",
+      "using phone",
+      "texting",
+      "texting",
+      "looking at phone",
+      "checking phone"
+    ],
+    "multiple_choice_answer": "texting"
+  },
+  {
+    "question_id": 55429001,
+    "image_id": 55429,
+    "image": "data/images/COCO_val2014_000000055429.jpg",
+    "question": "How many hot dogs are there?",
+    "answers": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "multiple_choice_answer": "2"
+  },
+  {
+    "question_id": 564868001,
+    "image_id": 564868,
+    "image": "data/images/COCO_val2014_000000564868.jpg",
+    "question": "What color is his shirt?",
+    "answers": [
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black"
+    ],
+    "multiple_choice_answer": "black"
+  },
+  {
+    "question_id": 330079000,
+    "image_id": 330079,
+    "image": "data/images/COCO_val2014_000000330079.jpg",
+    "question": "What is happening to the wheels?",
+    "answers": [
+      "they're retracting",
+      "they're raising",
+      "going up",
+      "going up",
+      "going in",
+      "their turning in",
+      "retracting",
+      "retracting",
+      "going in",
+      "closing"
+    ],
+    "multiple_choice_answer": "going up"
+  },
+  {
+    "question_id": 230619011,
+    "image_id": 230619,
+    "image": "data/images/COCO_val2014_000000230619.jpg",
+    "question": "Does this dog look startled?",
+    "answers": [
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 446522005,
+    "image_id": 446522,
+    "image": "data/images/COCO_val2014_000000446522.jpg",
+    "question": "What color is the dog?",
+    "answers": [
+      "black",
+      "brown and black",
+      "black and tan",
+      "brown",
+      "black",
+      "black, tan",
+      "black and brown",
+      "not sure",
+      "black",
+      "black"
+    ],
+    "multiple_choice_answer": "black"
+  },
+  {
+    "question_id": 416827008,
+    "image_id": 416827,
+    "image": "data/images/COCO_val2014_000000416827.jpg",
+    "question": "What color is the lead train car?",
+    "answers": [
+      "yellow",
+      "yellow",
+      "yellow and black",
+      "yellow",
+      "yellow and gray",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow"
+    ],
+    "multiple_choice_answer": "yellow"
+  },
+  {
+    "question_id": 447194002,
+    "image_id": 447194,
+    "image": "data/images/COCO_val2014_000000447194.jpg",
+    "question": "How many zebras are there?",
+    "answers": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "multiple_choice_answer": "1"
+  },
+  {
+    "question_id": 445561005,
+    "image_id": 445561,
+    "image": "data/images/COCO_val2014_000000445561.jpg",
+    "question": "What are the letters on the side of the plane?",
+    "answers": [
+      "d-eoju",
+      "dojo",
+      "dojo",
+      "d-eoju",
+      "d eoju",
+      "d-eoju",
+      "d-eoju",
+      "dojo",
+      "d-eoju",
+      "on tail"
+    ],
+    "multiple_choice_answer": "d-eoju"
+  },
+  {
+    "question_id": 161586002,
+    "image_id": 161586,
+    "image": "data/images/COCO_val2014_000000161586.jpg",
+    "question": "What color is the boy sock?",
+    "answers": [
+      "gray",
+      "gray",
+      "olive",
+      "gray",
+      "gray",
+      "gray",
+      "gray",
+      "gray",
+      "gray",
+      "gray"
+    ],
+    "multiple_choice_answer": "gray"
+  },
+  {
+    "question_id": 498802001,
+    "image_id": 498802,
+    "image": "data/images/COCO_val2014_000000498802.jpg",
+    "question": "Did she take a full swing?",
+    "answers": [
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 563281001,
+    "image_id": 563281,
+    "image": "data/images/COCO_val2014_000000563281.jpg",
+    "question": "What is the child doing?",
+    "answers": [
+      "looking record",
+      "brushing her teeth",
+      "looking at record",
+      "looking at record",
+      "looking",
+      "playing",
+      "exploring",
+      "holding record",
+      "looking at record",
+      "looking"
+    ],
+    "multiple_choice_answer": "looking at record"
+  },
+  {
+    "question_id": 504378000,
+    "image_id": 504378,
+    "image": "data/images/COCO_val2014_000000504378.jpg",
+    "question": "What kind of event would feature these types of planes?",
+    "answers": [
+      "air show",
+      "airshow",
+      "air show",
+      "air show",
+      "air show",
+      "air show",
+      "air show",
+      "airshow",
+      "airshow",
+      "airshow"
+    ],
+    "multiple_choice_answer": "air show"
+  },
+  {
+    "question_id": 238806002,
+    "image_id": 238806,
+    "image": "data/images/COCO_val2014_000000238806.jpg",
+    "question": "Are there any vegetables on the pizza?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 363887008,
+    "image_id": 363887,
+    "image": "data/images/COCO_val2014_000000363887.jpg",
+    "question": "What is on the back of the truck?",
+    "answers": [
+      "lights",
+      "equipment",
+      "hose",
+      "winch",
+      "fire-fighting equipment",
+      "tools",
+      "ladder",
+      "bumper",
+      "nothing",
+      "field"
+    ],
+    "multiple_choice_answer": "field"
+  },
+  {
+    "question_id": 272241001,
+    "image_id": 272241,
+    "image": "data/images/COCO_val2014_000000272241.jpg",
+    "question": "What is written on this cycle?",
+    "answers": [
+      "paso 750",
+      "paso 750",
+      "paso 750",
+      "paso 750",
+      "paso 750",
+      "paso 750",
+      "paso 750",
+      "paso 750",
+      "paso 750",
+      "paso 750"
+    ],
+    "multiple_choice_answer": "paso 750"
+  },
+  {
+    "question_id": 357354002,
+    "image_id": 357354,
+    "image": "data/images/COCO_val2014_000000357354.jpg",
+    "question": "Is the elephant trying to help?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "y",
+      "yes",
+      "yes",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 99416010,
+    "image_id": 99416,
+    "image": "data/images/COCO_val2014_000000099416.jpg",
+    "question": "How many people in the picture are wearing glasses?",
+    "answers": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "multiple_choice_answer": "2"
+  },
+  {
+    "question_id": 418092001,
+    "image_id": 418092,
+    "image": "data/images/COCO_val2014_000000418092.jpg",
+    "question": "Is it a sunny day?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 82229000,
+    "image_id": 82229,
+    "image": "data/images/COCO_val2014_000000082229.jpg",
+    "question": "Are any of the televisions on?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 115776000,
+    "image_id": 115776,
+    "image": "data/images/COCO_val2014_000000115776.jpg",
+    "question": "Is the plate a solid color?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 328530001,
+    "image_id": 328530,
+    "image": "data/images/COCO_val2014_000000328530.jpg",
+    "question": "How many plates are there?",
+    "answers": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "multiple_choice_answer": "2"
+  },
+  {
+    "question_id": 416968004,
+    "image_id": 416968,
+    "image": "data/images/COCO_val2014_000000416968.jpg",
+    "question": "What season of the year is it?",
+    "answers": [
+      "summer",
+      "summer",
+      "summer",
+      "spring",
+      "summer",
+      "summer",
+      "summer",
+      "summer",
+      "summer",
+      "spring or summer"
+    ],
+    "multiple_choice_answer": "summer"
+  },
+  {
+    "question_id": 200699000,
+    "image_id": 200699,
+    "image": "data/images/COCO_val2014_000000200699.jpg",
+    "question": "How many black cows are behind  a fence?",
+    "answers": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "0",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "multiple_choice_answer": "1"
+  },
+  {
+    "question_id": 140295001,
+    "image_id": 140295,
+    "image": "data/images/COCO_val2014_000000140295.jpg",
+    "question": "How many zebra stripes are there in the photo?",
+    "answers": [
+      "numerous",
+      "65",
+      "lots",
+      "15",
+      "many",
+      "52",
+      "54",
+      "lots",
+      "really now!",
+      "1 hundred fifty"
+    ],
+    "multiple_choice_answer": "lots"
+  },
+  {
+    "question_id": 301563014,
+    "image_id": 301563,
+    "image": "data/images/COCO_val2014_000000301563.jpg",
+    "question": "What are the people doing?",
+    "answers": [
+      "skiing",
+      "skiing",
+      "skiing",
+      "skiing",
+      "skiing",
+      "skating",
+      "skiing",
+      "skiing",
+      "skiing",
+      "skiing"
+    ],
+    "multiple_choice_answer": "skiing"
+  },
+  {
+    "question_id": 100274002,
+    "image_id": 100274,
+    "image": "data/images/COCO_val2014_000000100274.jpg",
+    "question": "Is this area near the port?",
+    "answers": [
+      "no",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "yes",
+      "no",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 108651001,
+    "image_id": 108651,
+    "image": "data/images/COCO_val2014_000000108651.jpg",
+    "question": "What color is the woman's visor?",
+    "answers": [
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow"
+    ],
+    "multiple_choice_answer": "yellow"
+  },
+  {
+    "question_id": 479440008,
+    "image_id": 479440,
+    "image": "data/images/COCO_val2014_000000479440.jpg",
+    "question": "Is the cat being silly?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 425120001,
+    "image_id": 425120,
+    "image": "data/images/COCO_val2014_000000425120.jpg",
+    "question": "What color is the grass?",
+    "answers": [
+      "green",
+      "green",
+      "green",
+      "green",
+      "green",
+      "green",
+      "green",
+      "green",
+      "green",
+      "green"
+    ],
+    "multiple_choice_answer": "green"
+  },
+  {
+    "question_id": 370090001,
+    "image_id": 370090,
+    "image": "data/images/COCO_val2014_000000370090.jpg",
+    "question": "Is there graffiti in the picture?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 571584021,
+    "image_id": 571584,
+    "image": "data/images/COCO_val2014_000000571584.jpg",
+    "question": "Is the street completely dry?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 300865002,
+    "image_id": 300865,
+    "image": "data/images/COCO_val2014_000000300865.jpg",
+    "question": "Which man is wearing a plaid suit?",
+    "answers": [
+      "left side",
+      "left one",
+      "one on left",
+      "left",
+      "left",
+      "left",
+      "one to left",
+      "left",
+      "on left",
+      "man on left"
+    ],
+    "multiple_choice_answer": "left"
+  },
+  {
+    "question_id": 254814008,
+    "image_id": 254814,
+    "image": "data/images/COCO_val2014_000000254814.jpg",
+    "question": "Are the bicycles riding in the road?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 532159001,
+    "image_id": 532159,
+    "image": "data/images/COCO_val2014_000000532159.jpg",
+    "question": "Does someone shape the hedge?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 295440003,
+    "image_id": 295440,
+    "image": "data/images/COCO_val2014_000000295440.jpg",
+    "question": "What color are the glasses?",
+    "answers": [
+      "clear",
+      "clear",
+      "clear",
+      "clear",
+      "clear",
+      "clear",
+      "clear",
+      "clear",
+      "clear",
+      "clear"
+    ],
+    "multiple_choice_answer": "clear"
+  },
+  {
+    "question_id": 528720009,
+    "image_id": 528720,
+    "image": "data/images/COCO_val2014_000000528720.jpg",
+    "question": "Is he wearing boots?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 391067002,
+    "image_id": 391067,
+    "image": "data/images/COCO_val2014_000000391067.jpg",
+    "question": "What kind of pizza?",
+    "answers": [
+      "salmon",
+      "not pizza",
+      "salmon",
+      "salmon",
+      "salmon",
+      "salmon",
+      "salmon",
+      "prosciutto",
+      "prosciutto and onion",
+      "salmon"
+    ],
+    "multiple_choice_answer": "salmon"
+  },
+  {
+    "question_id": 177069001,
+    "image_id": 177069,
+    "image": "data/images/COCO_val2014_000000177069.jpg",
+    "question": "What direction is the man's head in relation to his feet?",
+    "answers": [
+      "left",
+      "left",
+      "to right",
+      "opposite direction",
+      "right",
+      "left",
+      "left",
+      "right",
+      "same",
+      "front"
+    ],
+    "multiple_choice_answer": "left"
+  },
+  {
+    "question_id": 320944001,
+    "image_id": 320944,
+    "image": "data/images/COCO_val2014_000000320944.jpg",
+    "question": "What are the flags doing?",
+    "answers": [
+      "swinging",
+      "hanging",
+      "flying",
+      "hanging",
+      "decorating street",
+      "hanging",
+      "decoration",
+      "hanging",
+      "nothing",
+      "flying"
+    ],
+    "multiple_choice_answer": "hanging"
+  },
+  {
+    "question_id": 563381008,
+    "image_id": 563381,
+    "image": "data/images/COCO_val2014_000000563381.jpg",
+    "question": "What color are the sheep?",
+    "answers": [
+      "gray and black",
+      "black and beige",
+      "white",
+      "black and tan",
+      "dirty white",
+      "white and black",
+      "tan",
+      "cream",
+      "brown",
+      "off white"
+    ],
+    "multiple_choice_answer": "brown"
+  },
+  {
+    "question_id": 271560003,
+    "image_id": 271560,
+    "image": "data/images/COCO_val2014_000000271560.jpg",
+    "question": "Is this pic in color?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 69698000,
+    "image_id": 69698,
+    "image": "data/images/COCO_val2014_000000069698.jpg",
+    "question": "What toppings are on the pizza on the white plate?",
+    "answers": [
+      "peppers and onions",
+      "cheese, peppers",
+      "tomato and cheese",
+      "tomato",
+      "tomato, pepperoni, onion",
+      "cheese, peppers, onions",
+      "peppers and cheese",
+      "tomato",
+      "tomato cheese pepperoni",
+      "tomatoes,pepperoni and cheese"
+    ],
+    "multiple_choice_answer": "tomato"
+  },
+  {
+    "question_id": 473406005,
+    "image_id": 473406,
+    "image": "data/images/COCO_val2014_000000473406.jpg",
+    "question": "Did the little girl go potty?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 375914000,
+    "image_id": 375914,
+    "image": "data/images/COCO_val2014_000000375914.jpg",
+    "question": "What is holding the sign up?",
+    "answers": [
+      "signpost",
+      "pole",
+      "metal post",
+      "stick",
+      "sign",
+      "post",
+      "pole",
+      "post",
+      "post",
+      "pole"
+    ],
+    "multiple_choice_answer": "pole"
+  },
+  {
+    "question_id": 307993000,
+    "image_id": 307993,
+    "image": "data/images/COCO_val2014_000000307993.jpg",
+    "question": "Is this a service animal?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 424174001,
+    "image_id": 424174,
+    "image": "data/images/COCO_val2014_000000424174.jpg",
+    "question": "How many pieces of fruit are in the bowl?",
+    "answers": [
+      "30",
+      "26",
+      "dozens",
+      "many",
+      "many",
+      "50",
+      "30",
+      "dozens",
+      "30",
+      "30"
+    ],
+    "multiple_choice_answer": "30"
+  },
+  {
+    "question_id": 103035002,
+    "image_id": 103035,
+    "image": "data/images/COCO_val2014_000000103035.jpg",
+    "question": "What season does it seem to be?",
+    "answers": [
+      "winter",
+      "fall",
+      "winter",
+      "autumn",
+      "fall",
+      "fall",
+      "fall",
+      "fall",
+      "fall",
+      "fall"
+    ],
+    "multiple_choice_answer": "fall"
+  },
+  {
+    "question_id": 76087002,
+    "image_id": 76087,
+    "image": "data/images/COCO_val2014_000000076087.jpg",
+    "question": "Are there any infant giraffes?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 140713007,
+    "image_id": 140713,
+    "image": "data/images/COCO_val2014_000000140713.jpg",
+    "question": "How many tusks does the elephant have?",
+    "answers": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0"
+    ],
+    "multiple_choice_answer": "0"
+  },
+  {
+    "question_id": 494072000,
+    "image_id": 494072,
+    "image": "data/images/COCO_val2014_000000494072.jpg",
+    "question": "What season is this picture celebrating?",
+    "answers": [
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas",
+      "christmas"
+    ],
+    "multiple_choice_answer": "christmas"
+  },
+  {
+    "question_id": 200047001,
+    "image_id": 200047,
+    "image": "data/images/COCO_val2014_000000200047.jpg",
+    "question": "What are they watching?",
+    "answers": [
+      "tv",
+      "movie",
+      "tv",
+      "movie",
+      "movie",
+      "tv",
+      "tv",
+      "tv",
+      "movie",
+      "tv"
+    ],
+    "multiple_choice_answer": "tv"
+  },
+  {
+    "question_id": 151877000,
+    "image_id": 151877,
+    "image": "data/images/COCO_val2014_000000151877.jpg",
+    "question": "Is that a police officer speaking to the man?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 245701000,
+    "image_id": 245701,
+    "image": "data/images/COCO_val2014_000000245701.jpg",
+    "question": "Who is watching the man play tennis?",
+    "answers": [
+      "audience",
+      "spectators",
+      "viewers",
+      "spectators",
+      "spectators",
+      "spectators",
+      "crowd",
+      "spectators",
+      "spectators",
+      "fans"
+    ],
+    "multiple_choice_answer": "spectators"
+  },
+  {
+    "question_id": 151394001,
+    "image_id": 151394,
+    "image": "data/images/COCO_val2014_000000151394.jpg",
+    "question": "Does he know what he is doing?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "skating",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 167095000,
+    "image_id": 167095,
+    "image": "data/images/COCO_val2014_000000167095.jpg",
+    "question": "What is behind the parachute?",
+    "answers": [
+      "building",
+      "archway",
+      "building",
+      "building",
+      "building",
+      "building",
+      "building",
+      "building",
+      "church",
+      "building"
+    ],
+    "multiple_choice_answer": "building"
+  },
+  {
+    "question_id": 118542000,
+    "image_id": 118542,
+    "image": "data/images/COCO_val2014_000000118542.jpg",
+    "question": "How many people are in the photo?",
+    "answers": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "multiple_choice_answer": "1"
+  },
+  {
+    "question_id": 218017001,
+    "image_id": 218017,
+    "image": "data/images/COCO_val2014_000000218017.jpg",
+    "question": "Is the player wearing a hat?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 476233011,
+    "image_id": 476233,
+    "image": "data/images/COCO_val2014_000000476233.jpg",
+    "question": "Are the kids running after the ball?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 562632002,
+    "image_id": 562632,
+    "image": "data/images/COCO_val2014_000000562632.jpg",
+    "question": "Are there people waiting for the bus?",
+    "answers": [
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 249953001,
+    "image_id": 249953,
+    "image": "data/images/COCO_val2014_000000249953.jpg",
+    "question": "What color is the water?",
+    "answers": [
+      "white",
+      "blue",
+      "green",
+      "gray",
+      "gray",
+      "white and gray",
+      "white",
+      "blue",
+      "white",
+      "white"
+    ],
+    "multiple_choice_answer": "white"
+  },
+  {
+    "question_id": 353347007,
+    "image_id": 353347,
+    "image": "data/images/COCO_val2014_000000353347.jpg",
+    "question": "Are the lights on?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 50125008,
+    "image_id": 50125,
+    "image": "data/images/COCO_val2014_000000050125.jpg",
+    "question": "Is this a safe mode of transport?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 90956004,
+    "image_id": 90956,
+    "image": "data/images/COCO_val2014_000000090956.jpg",
+    "question": "What sport is being shown here?",
+    "answers": [
+      "skiing",
+      "skiing",
+      "skiing",
+      "skiing",
+      "skiing",
+      "skiing",
+      "skiing",
+      "skiing",
+      "skiing",
+      "skiing"
+    ],
+    "multiple_choice_answer": "skiing"
+  },
+  {
+    "question_id": 451714000,
+    "image_id": 451714,
+    "image": "data/images/COCO_val2014_000000451714.jpg",
+    "question": "Do you see the ski lift?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "drunk",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 183967001,
+    "image_id": 183967,
+    "image": "data/images/COCO_val2014_000000183967.jpg",
+    "question": "What is looking at you between the glass and bottle?",
+    "answers": [
+      "cat",
+      "cat",
+      "cat",
+      "cat",
+      "cat",
+      "cat",
+      "cat",
+      "cat",
+      "cat",
+      "cat"
+    ],
+    "multiple_choice_answer": "cat"
+  },
+  {
+    "question_id": 31878030,
+    "image_id": 31878,
+    "image": "data/images/COCO_val2014_000000031878.jpg",
+    "question": "Is this a kitchen?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 20107000,
+    "image_id": 20107,
+    "image": "data/images/COCO_val2014_000000020107.jpg",
+    "question": "What color is the hydrant?",
+    "answers": [
+      "tan",
+      "orange",
+      "tan",
+      "orange",
+      "orange",
+      "yellow",
+      "red",
+      "rust",
+      "light red",
+      "orange"
+    ],
+    "multiple_choice_answer": "orange"
+  },
+  {
+    "question_id": 209102000,
+    "image_id": 209102,
+    "image": "data/images/COCO_val2014_000000209102.jpg",
+    "question": "What color is the boats?",
+    "answers": [
+      "blue and white",
+      "blue",
+      "blue",
+      "blue",
+      "blue",
+      "blue",
+      "blue",
+      "blue",
+      "black",
+      "blue"
+    ],
+    "multiple_choice_answer": "blue"
+  },
+  {
+    "question_id": 337375001,
+    "image_id": 337375,
+    "image": "data/images/COCO_val2014_000000337375.jpg",
+    "question": "What is cast?",
+    "answers": [
+      "shadow",
+      "shadow",
+      "sunny",
+      "to throw something",
+      "sunny",
+      "shadow",
+      "shadow",
+      "shadow",
+      "boy skateboarding",
+      "nothing"
+    ],
+    "multiple_choice_answer": "shadow"
+  },
+  {
+    "question_id": 12991001,
+    "image_id": 12991,
+    "image": "data/images/COCO_val2014_000000012991.jpg",
+    "question": "How is the woman looking at the computer?",
+    "answers": [
+      "yes",
+      "with glasses",
+      "glancing right",
+      "while cooking",
+      "from across kitchen",
+      "with her eyes",
+      "turning to computer",
+      "side glance",
+      "looking left",
+      "standing and looking"
+    ],
+    "multiple_choice_answer": "with her eyes"
+  },
+  {
+    "question_id": 513555002,
+    "image_id": 513555,
+    "image": "data/images/COCO_val2014_000000513555.jpg",
+    "question": "Are there any sailboats?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "servo",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 137677006,
+    "image_id": 137677,
+    "image": "data/images/COCO_val2014_000000137677.jpg",
+    "question": "Are the wings up?",
+    "answers": [
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "yes",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 24480000,
+    "image_id": 24480,
+    "image": "data/images/COCO_val2014_000000024480.jpg",
+    "question": "Is this a male or female?",
+    "answers": [
+      "male",
+      "male",
+      "male",
+      "male",
+      "male",
+      "female",
+      "male",
+      "male",
+      "male",
+      "male"
+    ],
+    "multiple_choice_answer": "male"
+  },
+  {
+    "question_id": 284365005,
+    "image_id": 284365,
+    "image": "data/images/COCO_val2014_000000284365.jpg",
+    "question": "Is this a bathroom?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 580608004,
+    "image_id": 580608,
+    "image": "data/images/COCO_val2014_000000580608.jpg",
+    "question": "How many peppermint cans are there?",
+    "answers": [
+      "unsure",
+      "0",
+      "1",
+      "0",
+      "1",
+      "1",
+      "0",
+      "1",
+      "1",
+      "0"
+    ],
+    "multiple_choice_answer": "1"
+  },
+  {
+    "question_id": 495088023,
+    "image_id": 495088,
+    "image": "data/images/COCO_val2014_000000495088.jpg",
+    "question": "How many ducks are there?",
+    "answers": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "2",
+      "0",
+      "0"
+    ],
+    "multiple_choice_answer": "0"
+  },
+  {
+    "question_id": 519744004,
+    "image_id": 519744,
+    "image": "data/images/COCO_val2014_000000519744.jpg",
+    "question": "What kind of skateboard is this?",
+    "answers": [
+      "short",
+      "black",
+      "regular",
+      "regular",
+      "black one",
+      "regular",
+      "blue",
+      "black",
+      "black",
+      "skating"
+    ],
+    "multiple_choice_answer": "regular"
+  },
+  {
+    "question_id": 500335000,
+    "image_id": 500335,
+    "image": "data/images/COCO_val2014_000000500335.jpg",
+    "question": "Is the green train car closer to the camera than the blue train car?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "blue",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 193389004,
+    "image_id": 193389,
+    "image": "data/images/COCO_val2014_000000193389.jpg",
+    "question": "Where is the plane going?",
+    "answers": [
+      "hawaii",
+      "out of state",
+      "terminal",
+      "japan",
+      "hawaii",
+      "japan",
+      "hawaii",
+      "hawaii",
+      "hawaii",
+      "to terminal"
+    ],
+    "multiple_choice_answer": "hawaii"
+  },
+  {
+    "question_id": 474272002,
+    "image_id": 474272,
+    "image": "data/images/COCO_val2014_000000474272.jpg",
+    "question": "Is he happy?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 402233006,
+    "image_id": 402233,
+    "image": "data/images/COCO_val2014_000000402233.jpg",
+    "question": "Does this woman have long hair?",
+    "answers": [
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 56248000,
+    "image_id": 56248,
+    "image": "data/images/COCO_val2014_000000056248.jpg",
+    "question": "Are the seats full?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 186821006,
+    "image_id": 186821,
+    "image": "data/images/COCO_val2014_000000186821.jpg",
+    "question": "What type of vehicle is this?",
+    "answers": [
+      "bus",
+      "bus",
+      "bus",
+      "bus",
+      "bus",
+      "bus",
+      "bus",
+      "bus",
+      "bus",
+      "bus"
+    ],
+    "multiple_choice_answer": "bus"
+  },
+  {
+    "question_id": 355179001,
+    "image_id": 355179,
+    "image": "data/images/COCO_val2014_000000355179.jpg",
+    "question": "What gaming system is the girl playing?",
+    "answers": [
+      "wii",
+      "wii",
+      "wii",
+      "wii",
+      "wii",
+      "controls",
+      "wii",
+      "wii",
+      "wii",
+      "wii"
+    ],
+    "multiple_choice_answer": "wii"
+  },
+  {
+    "question_id": 332861003,
+    "image_id": 332861,
+    "image": "data/images/COCO_val2014_000000332861.jpg",
+    "question": "How many burners are being used?",
+    "answers": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "multiple_choice_answer": "1"
+  },
+  {
+    "question_id": 81354000,
+    "image_id": 81354,
+    "image": "data/images/COCO_val2014_000000081354.jpg",
+    "question": "Is the scissor rusted?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 560993002,
+    "image_id": 560993,
+    "image": "data/images/COCO_val2014_000000560993.jpg",
+    "question": "What is the design on the window?",
+    "answers": [
+      "none",
+      "blue frame",
+      "none",
+      "square",
+      "none",
+      "unknown",
+      "clear",
+      "trim line",
+      "rectangle",
+      "none"
+    ],
+    "multiple_choice_answer": "none"
+  },
+  {
+    "question_id": 216516003,
+    "image_id": 216516,
+    "image": "data/images/COCO_val2014_000000216516.jpg",
+    "question": "Is this person casting a shadow?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 263594002,
+    "image_id": 263594,
+    "image": "data/images/COCO_val2014_000000263594.jpg",
+    "question": "What kind of sticker or placard does the white car need to be parked legally?",
+    "answers": [
+      "handicap",
+      "disabled",
+      "handicapped",
+      "handicap",
+      "disabled",
+      "handicapped",
+      "disabled plate",
+      "handicapped sticker",
+      "handicap",
+      "handicap placard"
+    ],
+    "multiple_choice_answer": "handicap"
+  },
+  {
+    "question_id": 156324001,
+    "image_id": 156324,
+    "image": "data/images/COCO_val2014_000000156324.jpg",
+    "question": "Is this a reflection?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "person",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 245301002,
+    "image_id": 245301,
+    "image": "data/images/COCO_val2014_000000245301.jpg",
+    "question": "Which colors make up the horse's coat?",
+    "answers": [
+      "gray, white",
+      "white and gray",
+      "gray and white",
+      "white, black, brown",
+      "gray and white",
+      "gray",
+      "gray, white",
+      "white",
+      "gray and white",
+      "gray and white"
+    ],
+    "multiple_choice_answer": "gray and white"
+  },
+  {
+    "question_id": 16523006,
+    "image_id": 16523,
+    "image": "data/images/COCO_val2014_000000016523.jpg",
+    "question": "Is there carpet in the bathroom?",
+    "answers": [
+      "yes",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 369485002,
+    "image_id": 369485,
+    "image": "data/images/COCO_val2014_000000369485.jpg",
+    "question": "What room of a house is this?",
+    "answers": [
+      "bathroom",
+      "bathroom",
+      "bathroom",
+      "bathroom",
+      "bathroom",
+      "bathroom",
+      "bath",
+      "bathroom",
+      "bathroom",
+      "bathroom"
+    ],
+    "multiple_choice_answer": "bathroom"
+  },
+  {
+    "question_id": 475890003,
+    "image_id": 475890,
+    "image": "data/images/COCO_val2014_000000475890.jpg",
+    "question": "Are the tree leaves green?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 250608008,
+    "image_id": 250608,
+    "image": "data/images/COCO_val2014_000000250608.jpg",
+    "question": "What color is the bus?",
+    "answers": [
+      "blue, white",
+      "white",
+      "blue and white",
+      "blue and white",
+      "blue",
+      "blue white",
+      "blue and white",
+      "white",
+      "blue",
+      "white and blue"
+    ],
+    "multiple_choice_answer": "blue and white"
+  },
+  {
+    "question_id": 203102001,
+    "image_id": 203102,
+    "image": "data/images/COCO_val2014_000000203102.jpg",
+    "question": "What color is the ground?",
+    "answers": [
+      "brown",
+      "orange",
+      "reddish brown",
+      "orange",
+      "brown",
+      "brown",
+      "reddish-brown",
+      "brown",
+      "orange",
+      "orange"
+    ],
+    "multiple_choice_answer": "orange"
+  },
+  {
+    "question_id": 384661001,
+    "image_id": 384661,
+    "image": "data/images/COCO_val2014_000000384661.jpg",
+    "question": "Does a serious cook live here?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 100438000,
+    "image_id": 100438,
+    "image": "data/images/COCO_val2014_000000100438.jpg",
+    "question": "Is the man likely on a date?",
+    "answers": [
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 49731016,
+    "image_id": 49731,
+    "image": "data/images/COCO_val2014_000000049731.jpg",
+    "question": "What are the riding on?",
+    "answers": [
+      "snowboard",
+      "snowboard",
+      "skis",
+      "snowboard",
+      "snowboard",
+      "snowboard",
+      "snowboard",
+      "snowboarding",
+      "snowboard",
+      "snow"
+    ],
+    "multiple_choice_answer": "snowboard"
+  },
+  {
+    "question_id": 395890001,
+    "image_id": 395890,
+    "image": "data/images/COCO_val2014_000000395890.jpg",
+    "question": "Do you think the woman is happy with this picture of herself?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 42793000,
+    "image_id": 42793,
+    "image": "data/images/COCO_val2014_000000042793.jpg",
+    "question": "Are there any boats in this picture?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 326820004,
+    "image_id": 326820,
+    "image": "data/images/COCO_val2014_000000326820.jpg",
+    "question": "What color are the petals?",
+    "answers": [
+      "yellow white",
+      "yellow",
+      "yellow",
+      "yellow",
+      "yellow and white",
+      "yellow",
+      "yellow and white",
+      "yellow",
+      "yellow",
+      "yellow, white"
+    ],
+    "multiple_choice_answer": "yellow"
+  },
+  {
+    "question_id": 154053000,
+    "image_id": 154053,
+    "image": "data/images/COCO_val2014_000000154053.jpg",
+    "question": "Is the dog walking on the man's right or his left?",
+    "answers": [
+      "left",
+      "right",
+      "yes",
+      "left",
+      "left",
+      "right",
+      "left",
+      "left",
+      "right",
+      "right"
+    ],
+    "multiple_choice_answer": "left"
+  },
+  {
+    "question_id": 199055005,
+    "image_id": 199055,
+    "image": "data/images/COCO_val2014_000000199055.jpg",
+    "question": "Is this taking place at a skate park?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 262531004,
+    "image_id": 262531,
+    "image": "data/images/COCO_val2014_000000262531.jpg",
+    "question": "What color is the couch?",
+    "answers": [
+      "green",
+      "black",
+      "green",
+      "no couch visible",
+      "no couch",
+      "unanswerable",
+      "brown",
+      "black",
+      "unknown",
+      "brown"
+    ],
+    "multiple_choice_answer": "brown"
+  },
+  {
+    "question_id": 114458002,
+    "image_id": 114458,
+    "image": "data/images/COCO_val2014_000000114458.jpg",
+    "question": "Are the stuffed animals bigger than the baby?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 376247002,
+    "image_id": 376247,
+    "image": "data/images/COCO_val2014_000000376247.jpg",
+    "question": "Was this photo taken in the 21st century?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 38479003,
+    "image_id": 38479,
+    "image": "data/images/COCO_val2014_000000038479.jpg",
+    "question": "Is the thing with a clock on it the same shape as an item generally used to calculate fevers?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 469543002,
+    "image_id": 469543,
+    "image": "data/images/COCO_val2014_000000469543.jpg",
+    "question": "How many beds are next to each other?",
+    "answers": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "multiple_choice_answer": "2"
+  },
+  {
+    "question_id": 514598002,
+    "image_id": 514598,
+    "image": "data/images/COCO_val2014_000000514598.jpg",
+    "question": "What is the woman posing with?",
+    "answers": [
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "surfboard"
+    ],
+    "multiple_choice_answer": "surfboard"
+  },
+  {
+    "question_id": 550287003,
+    "image_id": 550287,
+    "image": "data/images/COCO_val2014_000000550287.jpg",
+    "question": "Are all the dogs looking at you?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 470909030,
+    "image_id": 470909,
+    "image": "data/images/COCO_val2014_000000470909.jpg",
+    "question": "Is all the furniture black?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 15338001,
+    "image_id": 15338,
+    "image": "data/images/COCO_val2014_000000015338.jpg",
+    "question": "What is the weather like?",
+    "answers": [
+      "clear",
+      "sunny",
+      "sunny",
+      "sunny",
+      "sunny",
+      "sunny",
+      "sunny",
+      "sunny",
+      "sunny",
+      "clear and sunny"
+    ],
+    "multiple_choice_answer": "sunny"
+  },
+  {
+    "question_id": 359959000,
+    "image_id": 359959,
+    "image": "data/images/COCO_val2014_000000359959.jpg",
+    "question": "Does anything in this photo look like a robot mask?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 567789004,
+    "image_id": 567789,
+    "image": "data/images/COCO_val2014_000000567789.jpg",
+    "question": "Is there a glare on the glass?",
+    "answers": [
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 231169002,
+    "image_id": 231169,
+    "image": "data/images/COCO_val2014_000000231169.jpg",
+    "question": "Is the train moving?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 470909025,
+    "image_id": 470909,
+    "image": "data/images/COCO_val2014_000000470909.jpg",
+    "question": "How many pictures are on the wall?",
+    "answers": [
+      "3",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "7",
+      "3",
+      "4",
+      "3"
+    ],
+    "multiple_choice_answer": "3"
+  },
+  {
+    "question_id": 168781012,
+    "image_id": 168781,
+    "image": "data/images/COCO_val2014_000000168781.jpg",
+    "question": "How many humans are in the photo?",
+    "answers": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "multiple_choice_answer": "1"
+  },
+  {
+    "question_id": 29020001,
+    "image_id": 29020,
+    "image": "data/images/COCO_val2014_000000029020.jpg",
+    "question": "What time of day is it?",
+    "answers": [
+      "midday",
+      "evening",
+      "afternoon",
+      "morning",
+      "evening",
+      "daytime",
+      "3pm",
+      "afternoon",
+      "afternoon",
+      "evening"
+    ],
+    "multiple_choice_answer": "evening"
+  },
+  {
+    "question_id": 284365004,
+    "image_id": 284365,
+    "image": "data/images/COCO_val2014_000000284365.jpg",
+    "question": "What room is this?",
+    "answers": [
+      "kitchen",
+      "kitchen",
+      "kitchen",
+      "kitchen",
+      "kitchen",
+      "kitchen",
+      "kitchen",
+      "kitchen",
+      "kitchen",
+      "kitchen"
+    ],
+    "multiple_choice_answer": "kitchen"
+  },
+  {
+    "question_id": 54520002,
+    "image_id": 54520,
+    "image": "data/images/COCO_val2014_000000054520.jpg",
+    "question": "What are the green things?",
+    "answers": [
+      "broccoli",
+      "broccoli",
+      "broccoli",
+      "broccoli",
+      "broccoli",
+      "broccoli",
+      "broccoli",
+      "broccoli",
+      "broccoli",
+      "broccoli"
+    ],
+    "multiple_choice_answer": "broccoli"
+  },
+  {
+    "question_id": 514668001,
+    "image_id": 514668,
+    "image": "data/images/COCO_val2014_000000514668.jpg",
+    "question": "Is the cat comfortable?",
+    "answers": [
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 285607006,
+    "image_id": 285607,
+    "image": "data/images/COCO_val2014_000000285607.jpg",
+    "question": "What is blue?",
+    "answers": [
+      "sky",
+      "sky",
+      "sky",
+      "sky",
+      "sky",
+      "sky",
+      "sky",
+      "sky",
+      "sky",
+      "sky"
+    ],
+    "multiple_choice_answer": "sky"
+  },
+  {
+    "question_id": 214123002,
+    "image_id": 214123,
+    "image": "data/images/COCO_val2014_000000214123.jpg",
+    "question": "Are these women friends?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "ing",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 386313004,
+    "image_id": 386313,
+    "image": "data/images/COCO_val2014_000000386313.jpg",
+    "question": "What does the sign on the bottom left of the shelves say?",
+    "answers": [
+      "fat bayou",
+      "fat bayou",
+      "fat bayou",
+      "fat bayou",
+      "fat bayou",
+      "fat bayou",
+      "fat bayou",
+      "fat bayou",
+      "fat bayou",
+      "fat bayou"
+    ],
+    "multiple_choice_answer": "fat bayou"
+  },
+  {
+    "question_id": 81594000,
+    "image_id": 81594,
+    "image": "data/images/COCO_val2014_000000081594.jpg",
+    "question": "What type of jacket is the woman wearing?",
+    "answers": [
+      "trench coat",
+      "mid-length",
+      "tied around jacket",
+      "button up",
+      "trench coat",
+      "raincoat",
+      "tan",
+      "raincoat",
+      "trench coat",
+      "trench coat"
+    ],
+    "multiple_choice_answer": "trench coat"
+  },
+  {
+    "question_id": 393284013,
+    "image_id": 393284,
+    "image": "data/images/COCO_val2014_000000393284.jpg",
+    "question": "What is in the air?",
+    "answers": [
+      "snowboarder",
+      "man",
+      "skier",
+      "person",
+      "snowboarder",
+      "snowboarder",
+      "snow",
+      "snowboarder",
+      "snowboarder",
+      "person on snowboard"
+    ],
+    "multiple_choice_answer": "snowboarder"
+  },
+  {
+    "question_id": 486805005,
+    "image_id": 486805,
+    "image": "data/images/COCO_val2014_000000486805.jpg",
+    "question": "Does this zebra's back itch?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "maybe",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 309434014,
+    "image_id": 309434,
+    "image": "data/images/COCO_val2014_000000309434.jpg",
+    "question": "What is the color of the plane?",
+    "answers": [
+      "silver",
+      "silver",
+      "silver",
+      "silver",
+      "silver",
+      "silver",
+      "silver",
+      "gray",
+      "gray",
+      "gray"
+    ],
+    "multiple_choice_answer": "silver"
+  },
+  {
+    "question_id": 205451004,
+    "image_id": 205451,
+    "image": "data/images/COCO_val2014_000000205451.jpg",
+    "question": "What animal is in this  photo?",
+    "answers": [
+      "elephant",
+      "elephant",
+      "elephant",
+      "elephant",
+      "elephant",
+      "elephant",
+      "elephant",
+      "elephant",
+      "elephant",
+      "elephant"
+    ],
+    "multiple_choice_answer": "elephant"
+  },
+  {
+    "question_id": 131504000,
+    "image_id": 131504,
+    "image": "data/images/COCO_val2014_000000131504.jpg",
+    "question": "Are the numbers on the clock Roman numerals?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 278237003,
+    "image_id": 278237,
+    "image": "data/images/COCO_val2014_000000278237.jpg",
+    "question": "How many horses?",
+    "answers": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "multiple_choice_answer": "0"
+  },
+  {
+    "question_id": 315209002,
+    "image_id": 315209,
+    "image": "data/images/COCO_val2014_000000315209.jpg",
+    "question": "What color is the biggest sign?",
+    "answers": [
+      "white",
+      "white",
+      "white",
+      "white",
+      "white",
+      "off white",
+      "white",
+      "white",
+      "white",
+      "white"
+    ],
+    "multiple_choice_answer": "white"
+  },
+  {
+    "question_id": 260261009,
+    "image_id": 260261,
+    "image": "data/images/COCO_val2014_000000260261.jpg",
+    "question": "How many types of apples do you see?",
+    "answers": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "2",
+      "many",
+      "0",
+      "2",
+      "0",
+      "0"
+    ],
+    "multiple_choice_answer": "0"
+  },
+  {
+    "question_id": 44802013,
+    "image_id": 44802,
+    "image": "data/images/COCO_val2014_000000044802.jpg",
+    "question": "Is the man in white in motion?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 27662005,
+    "image_id": 27662,
+    "image": "data/images/COCO_val2014_000000027662.jpg",
+    "question": "How many boats are there?",
+    "answers": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "multiple_choice_answer": "1"
+  },
+  {
+    "question_id": 532463000,
+    "image_id": 532463,
+    "image": "data/images/COCO_val2014_000000532463.jpg",
+    "question": "How many bags are on the bench?",
+    "answers": [
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5"
+    ],
+    "multiple_choice_answer": "5"
+  },
+  {
+    "question_id": 428357005,
+    "image_id": 428357,
+    "image": "data/images/COCO_val2014_000000428357.jpg",
+    "question": "What are outside?",
+    "answers": [
+      "planes",
+      "airplanes",
+      "planes",
+      "planes",
+      "planes",
+      "planes",
+      "planes",
+      "planes",
+      "planes",
+      "planes"
+    ],
+    "multiple_choice_answer": "planes"
+  },
+  {
+    "question_id": 350107000,
+    "image_id": 350107,
+    "image": "data/images/COCO_val2014_000000350107.jpg",
+    "question": "Is this a green cake bread?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 548014003,
+    "image_id": 548014,
+    "image": "data/images/COCO_val2014_000000548014.jpg",
+    "question": "What is on the man's face?",
+    "answers": [
+      "frown",
+      "eyeglasses",
+      "glasses",
+      "glasses",
+      "glasses",
+      "glasses",
+      "glasses",
+      "glasses",
+      "eyeglasses",
+      "glasses"
+    ],
+    "multiple_choice_answer": "glasses"
+  },
+  {
+    "question_id": 482626000,
+    "image_id": 482626,
+    "image": "data/images/COCO_val2014_000000482626.jpg",
+    "question": "What color are the animals?",
+    "answers": [
+      "brown and white",
+      "brown",
+      "brown",
+      "brown spotted",
+      "brown",
+      "gold",
+      "brown and white",
+      "brown and white",
+      "brown",
+      "brown/tan"
+    ],
+    "multiple_choice_answer": "brown"
+  },
+  {
+    "question_id": 281512022,
+    "image_id": 281512,
+    "image": "data/images/COCO_val2014_000000281512.jpg",
+    "question": "What letter is on the very left?",
+    "answers": [
+      "s",
+      "s",
+      "s",
+      "s",
+      "stop",
+      "stop",
+      "s",
+      "s",
+      "s",
+      "s"
+    ],
+    "multiple_choice_answer": "s"
+  },
+  {
+    "question_id": 205002018,
+    "image_id": 205002,
+    "image": "data/images/COCO_val2014_000000205002.jpg",
+    "question": "How many fingers is the rider holding up?",
+    "answers": [
+      "0",
+      "0",
+      "0",
+      "10",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "multiple_choice_answer": "0"
+  },
+  {
+    "question_id": 130773000,
+    "image_id": 130773,
+    "image": "data/images/COCO_val2014_000000130773.jpg",
+    "question": "What color is the frisbee?",
+    "answers": [
+      "orange",
+      "orange",
+      "orange",
+      "orange",
+      "orange",
+      "orange",
+      "orange",
+      "orange",
+      "orange",
+      "yellow orange"
+    ],
+    "multiple_choice_answer": "orange"
+  },
+  {
+    "question_id": 403020007,
+    "image_id": 403020,
+    "image": "data/images/COCO_val2014_000000403020.jpg",
+    "question": "Does the giraffe look happy?",
+    "answers": [
+      "yes",
+      "look",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 514396005,
+    "image_id": 514396,
+    "image": "data/images/COCO_val2014_000000514396.jpg",
+    "question": "Are the leaves green?",
+    "answers": [
+      "no",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 475223001,
+    "image_id": 475223,
+    "image": "data/images/COCO_val2014_000000475223.jpg",
+    "question": "What type of bird is in the picture?",
+    "answers": [
+      "pelican",
+      "stork",
+      "seagull",
+      "big brown bird",
+      "seagull",
+      "pelican",
+      "crane",
+      "heron",
+      "aquatic bird",
+      "gull"
+    ],
+    "multiple_choice_answer": "pelican"
+  },
+  {
+    "question_id": 515303002,
+    "image_id": 515303,
+    "image": "data/images/COCO_val2014_000000515303.jpg",
+    "question": "Is this a two horsepower vehicle?",
+    "answers": [
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 542509002,
+    "image_id": 542509,
+    "image": "data/images/COCO_val2014_000000542509.jpg",
+    "question": "What room is this?",
+    "answers": [
+      "office",
+      "office",
+      "office",
+      "office",
+      "studio",
+      "computer",
+      "office",
+      "office",
+      "computer room",
+      "office"
+    ],
+    "multiple_choice_answer": "office"
+  },
+  {
+    "question_id": 411821001,
+    "image_id": 411821,
+    "image": "data/images/COCO_val2014_000000411821.jpg",
+    "question": "What is inside the suitcases?",
+    "answers": [
+      "clothes",
+      "clothes",
+      "unknown",
+      "nothing",
+      "clothes",
+      "clothes",
+      "clothes",
+      "clothes",
+      "don't know",
+      "clothes"
+    ],
+    "multiple_choice_answer": "clothes"
+  },
+  {
+    "question_id": 365997003,
+    "image_id": 365997,
+    "image": "data/images/COCO_val2014_000000365997.jpg",
+    "question": "How many horses are there?",
+    "answers": [
+      "3",
+      "3",
+      "3",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "3",
+      "3"
+    ],
+    "multiple_choice_answer": "3"
+  },
+  {
+    "question_id": 334074002,
+    "image_id": 334074,
+    "image": "data/images/COCO_val2014_000000334074.jpg",
+    "question": "Can you see any spider monkeys?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 216006006,
+    "image_id": 216006,
+    "image": "data/images/COCO_val2014_000000216006.jpg",
+    "question": "Are signs in a language other than English?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 548267005,
+    "image_id": 548267,
+    "image": "data/images/COCO_val2014_000000548267.jpg",
+    "question": "Are the animals on a mountain side?",
+    "answers": [
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 38709004,
+    "image_id": 38709,
+    "image": "data/images/COCO_val2014_000000038709.jpg",
+    "question": "Are there a lot of kids?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 474344003,
+    "image_id": 474344,
+    "image": "data/images/COCO_val2014_000000474344.jpg",
+    "question": "What is the man holding in his arm?",
+    "answers": [
+      "bat",
+      "bat",
+      "bat",
+      "baseball bat",
+      "bat",
+      "baseball bat",
+      "baseball bat",
+      "bat",
+      "bat",
+      "baseball bat"
+    ],
+    "multiple_choice_answer": "bat"
+  },
+  {
+    "question_id": 356953000,
+    "image_id": 356953,
+    "image": "data/images/COCO_val2014_000000356953.jpg",
+    "question": "How many boats are in the water?",
+    "answers": [
+      "1",
+      "2",
+      "1",
+      "2",
+      "1",
+      "2",
+      "2",
+      "2",
+      "2",
+      "1"
+    ],
+    "multiple_choice_answer": "2"
+  },
+  {
+    "question_id": 455698005,
+    "image_id": 455698,
+    "image": "data/images/COCO_val2014_000000455698.jpg",
+    "question": "How many zebras are facing the camera?",
+    "answers": [
+      "5",
+      "4",
+      "2",
+      "3",
+      "2",
+      "2",
+      "3",
+      "3",
+      "4",
+      "2"
+    ],
+    "multiple_choice_answer": "2"
+  },
+  {
+    "question_id": 161877017,
+    "image_id": 161877,
+    "image": "data/images/COCO_val2014_000000161877.jpg",
+    "question": "Is the man playing Xbox?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 83036063,
+    "image_id": 83036,
+    "image": "data/images/COCO_val2014_000000083036.jpg",
+    "question": "What is hanging on the wall?",
+    "answers": [
+      "nothing",
+      "projector screen",
+      "screen",
+      "whiteboard",
+      "advertisements",
+      "screen",
+      "screen",
+      "screen",
+      "tv screen",
+      "projection screen"
+    ],
+    "multiple_choice_answer": "screen"
+  },
+  {
+    "question_id": 120248013,
+    "image_id": 120248,
+    "image": "data/images/COCO_val2014_000000120248.jpg",
+    "question": "What are all those green things in the background?",
+    "answers": [
+      "trees",
+      "trees",
+      "trees",
+      "trees",
+      "trees",
+      "trees",
+      "trees",
+      "trees",
+      "trees",
+      "trees"
+    ],
+    "multiple_choice_answer": "trees"
+  },
+  {
+    "question_id": 115885002,
+    "image_id": 115885,
+    "image": "data/images/COCO_val2014_000000115885.jpg",
+    "question": "Is this a train?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 371117011,
+    "image_id": 371117,
+    "image": "data/images/COCO_val2014_000000371117.jpg",
+    "question": "Where is the cat sitting?",
+    "answers": [
+      "desk",
+      "behind monitor",
+      "desk",
+      "on desk",
+      "table",
+      "desk",
+      "behind computer",
+      "desk",
+      "table",
+      "desk"
+    ],
+    "multiple_choice_answer": "desk"
+  },
+  {
+    "question_id": 160393002,
+    "image_id": 160393,
+    "image": "data/images/COCO_val2014_000000160393.jpg",
+    "question": "Does this home have hardwood floors?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 112997003,
+    "image_id": 112997,
+    "image": "data/images/COCO_val2014_000000112997.jpg",
+    "question": "Is this a house phone?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "maybe",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 45467003,
+    "image_id": 45467,
+    "image": "data/images/COCO_val2014_000000045467.jpg",
+    "question": "Is the fence made of wood?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 451674006,
+    "image_id": 451674,
+    "image": "data/images/COCO_val2014_000000451674.jpg",
+    "question": "Is this a big city?",
+    "answers": [
+      "yes",
+      "no",
+      "no",
+      "no",
+      "cannot tell",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 236865001,
+    "image_id": 236865,
+    "image": "data/images/COCO_val2014_000000236865.jpg",
+    "question": "Where is the kid standing?",
+    "answers": [
+      "in driveway",
+      "driveway",
+      "driveway",
+      "driveway",
+      "on street",
+      "in park",
+      "on sidewalk",
+      "street",
+      "driveway",
+      "outside"
+    ],
+    "multiple_choice_answer": "driveway"
+  },
+  {
+    "question_id": 410221013,
+    "image_id": 410221,
+    "image": "data/images/COCO_val2014_000000410221.jpg",
+    "question": "Will it rain soon?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 183833001,
+    "image_id": 183833,
+    "image": "data/images/COCO_val2014_000000183833.jpg",
+    "question": "What is the building made of?",
+    "answers": [
+      "concrete",
+      "cement",
+      "bricks",
+      "stone",
+      "concrete",
+      "brick",
+      "concrete",
+      "bricks",
+      "brick",
+      "concrete"
+    ],
+    "multiple_choice_answer": "concrete"
+  },
+  {
+    "question_id": 458481005,
+    "image_id": 458481,
+    "image": "data/images/COCO_val2014_000000458481.jpg",
+    "question": "Why is some of the grass brown?",
+    "answers": [
+      "it is dead",
+      "dead",
+      "don't know",
+      "no water",
+      "yes",
+      "animals sat on it",
+      "its dead",
+      "dry",
+      "eaten",
+      "dead"
+    ],
+    "multiple_choice_answer": "dead"
+  },
+  {
+    "question_id": 41923002,
+    "image_id": 41923,
+    "image": "data/images/COCO_val2014_000000041923.jpg",
+    "question": "What kind of sauce is that?",
+    "answers": [
+      "ketchup",
+      "bbq",
+      "barbeque",
+      "au jus",
+      "au jus",
+      "soy sauce",
+      "au jus",
+      "ketchup",
+      "beef sauce",
+      "barbecue"
+    ],
+    "multiple_choice_answer": "au jus"
+  },
+  {
+    "question_id": 491872000,
+    "image_id": 491872,
+    "image": "data/images/COCO_val2014_000000491872.jpg",
+    "question": "Is this a toilet?",
+    "answers": [
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 541783002,
+    "image_id": 541783,
+    "image": "data/images/COCO_val2014_000000541783.jpg",
+    "question": "Was this picture taken inside a body?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 246327011,
+    "image_id": 246327,
+    "image": "data/images/COCO_val2014_000000246327.jpg",
+    "question": "What color is the countertops?",
+    "answers": [
+      "gray",
+      "silver",
+      "gray",
+      "tan",
+      "gray",
+      "tan",
+      "gray",
+      "wood",
+      "gray",
+      "brown"
+    ],
+    "multiple_choice_answer": "gray"
+  },
+  {
+    "question_id": 556901001,
+    "image_id": 556901,
+    "image": "data/images/COCO_val2014_000000556901.jpg",
+    "question": "What would this location be called?",
+    "answers": [
+      "lake",
+      "lake",
+      "lake",
+      "lake",
+      "lake",
+      "pond",
+      "airport",
+      "beach",
+      "lake park",
+      "port"
+    ],
+    "multiple_choice_answer": "lake"
+  },
+  {
+    "question_id": 153061010,
+    "image_id": 153061,
+    "image": "data/images/COCO_val2014_000000153061.jpg",
+    "question": "Where is the truck going?",
+    "answers": [
+      "unanswerable",
+      "nowhere",
+      "farm",
+      "car show",
+      "nowhere",
+      "road",
+      "show",
+      "nowhere",
+      "to ranch",
+      "home"
+    ],
+    "multiple_choice_answer": "nowhere"
+  },
+  {
+    "question_id": 442609003,
+    "image_id": 442609,
+    "image": "data/images/COCO_val2014_000000442609.jpg",
+    "question": "Where is the knife?",
+    "answers": [
+      "on cutting board on stove",
+      "stove",
+      "on stove",
+      "on cutting board",
+      "stove",
+      "on stove",
+      "stovetop",
+      "on stove top",
+      "oven",
+      "on cutting board"
+    ],
+    "multiple_choice_answer": "on stove"
+  },
+  {
+    "question_id": 133923001,
+    "image_id": 133923,
+    "image": "data/images/COCO_val2014_000000133923.jpg",
+    "question": "What color is the car?",
+    "answers": [
+      "blue",
+      "blue",
+      "blue",
+      "sky blue",
+      "blue",
+      "blue",
+      "blue",
+      "purple",
+      "blue",
+      "blue"
+    ],
+    "multiple_choice_answer": "blue"
+  },
+  {
+    "question_id": 484893002,
+    "image_id": 484893,
+    "image": "data/images/COCO_val2014_000000484893.jpg",
+    "question": "What animal is this?",
+    "answers": [
+      "sheep",
+      "sheep",
+      "sheep",
+      "lamb",
+      "sheep",
+      "sheep",
+      "sheep",
+      "goat",
+      "sheep",
+      "sheep"
+    ],
+    "multiple_choice_answer": "sheep"
+  },
+  {
+    "question_id": 85568000,
+    "image_id": 85568,
+    "image": "data/images/COCO_val2014_000000085568.jpg",
+    "question": "Is this in the woods?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 33499001,
+    "image_id": 33499,
+    "image": "data/images/COCO_val2014_000000033499.jpg",
+    "question": "How many white globes do you see?",
+    "answers": [
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "2",
+      "4",
+      "4"
+    ],
+    "multiple_choice_answer": "4"
+  },
+  {
+    "question_id": 222782003,
+    "image_id": 222782,
+    "image": "data/images/COCO_val2014_000000222782.jpg",
+    "question": "What is the name of the gas station?",
+    "answers": [
+      "amoco",
+      "amoco",
+      "amoco",
+      "american amoco",
+      "amoco",
+      "amoco",
+      "american amoco gas",
+      "american amoco gas",
+      "amoco",
+      "amoco"
+    ],
+    "multiple_choice_answer": "amoco"
+  },
+  {
+    "question_id": 163057003,
+    "image_id": 163057,
+    "image": "data/images/COCO_val2014_000000163057.jpg",
+    "question": "How many kites are there?",
+    "answers": [
+      "3",
+      "5",
+      "4",
+      "5",
+      "5",
+      "5",
+      "4",
+      "5",
+      "4",
+      "4"
+    ],
+    "multiple_choice_answer": "5"
+  },
+  {
+    "question_id": 131938002,
+    "image_id": 131938,
+    "image": "data/images/COCO_val2014_000000131938.jpg",
+    "question": "Are the cat's eyes green?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 534335003,
+    "image_id": 534335,
+    "image": "data/images/COCO_val2014_000000534335.jpg",
+    "question": "How many hot dogs are there?",
+    "answers": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "multiple_choice_answer": "1"
+  },
+  {
+    "question_id": 505400003,
+    "image_id": 505400,
+    "image": "data/images/COCO_val2014_000000505400.jpg",
+    "question": "What is their in the man hand?",
+    "answers": [
+      "frisbee",
+      "frisbee",
+      "frisbee",
+      "frisbee",
+      "frisbee",
+      "frisbee",
+      "frisbee",
+      "frisbee",
+      "frisbee",
+      "frisbee"
+    ],
+    "multiple_choice_answer": "frisbee"
+  },
+  {
+    "question_id": 360878000,
+    "image_id": 360878,
+    "image": "data/images/COCO_val2014_000000360878.jpg",
+    "question": "Is the woman in the photo wearing a bra?",
+    "answers": [
+      "yes",
+      "wishing",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 401539002,
+    "image_id": 401539,
+    "image": "data/images/COCO_val2014_000000401539.jpg",
+    "question": "What are the men doing?",
+    "answers": [
+      "horse riding",
+      "riding horses",
+      "herding",
+      "rounding up horses",
+      "roping horses",
+      "herding",
+      "grazing",
+      "rounding up horses",
+      "riding horses",
+      "herding horses"
+    ],
+    "multiple_choice_answer": "herding"
+  },
+  {
+    "question_id": 557564002,
+    "image_id": 557564,
+    "image": "data/images/COCO_val2014_000000557564.jpg",
+    "question": "Does his tie match his handkerchief?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 140640012,
+    "image_id": 140640,
+    "image": "data/images/COCO_val2014_000000140640.jpg",
+    "question": "Are all the women wearing modern hats?",
+    "answers": [
+      "no",
+      "no",
+      "yes",
+      "club",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 528604019,
+    "image_id": 528604,
+    "image": "data/images/COCO_val2014_000000528604.jpg",
+    "question": "Do the two seem comfortable with each other?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 441472009,
+    "image_id": 441472,
+    "image": "data/images/COCO_val2014_000000441472.jpg",
+    "question": "What is the person doing?",
+    "answers": [
+      "snowboarding",
+      "snowboarding",
+      "snowboarding",
+      "snowboarding",
+      "snowboarding",
+      "snowboarding",
+      "snowboarding",
+      "snowboarding",
+      "snowboarding",
+      "snowboarding"
+    ],
+    "multiple_choice_answer": "snowboarding"
+  },
+  {
+    "question_id": 10040003,
+    "image_id": 10040,
+    "image": "data/images/COCO_val2014_000000010040.jpg",
+    "question": "How many men are wearing hats?",
+    "answers": [
+      "5",
+      "4",
+      "5",
+      "3",
+      "3",
+      "3",
+      "3",
+      "4",
+      "3",
+      "3"
+    ],
+    "multiple_choice_answer": "3"
+  },
+  {
+    "question_id": 472030002,
+    "image_id": 472030,
+    "image": "data/images/COCO_val2014_000000472030.jpg",
+    "question": "How many cars can be seen?",
+    "answers": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "multiple_choice_answer": "0"
+  },
+  {
+    "question_id": 165752003,
+    "image_id": 165752,
+    "image": "data/images/COCO_val2014_000000165752.jpg",
+    "question": "Is that a black bear?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 171740000,
+    "image_id": 171740,
+    "image": "data/images/COCO_val2014_000000171740.jpg",
+    "question": "Is there a black pillow?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 367535000,
+    "image_id": 367535,
+    "image": "data/images/COCO_val2014_000000367535.jpg",
+    "question": "What color are the sheets?",
+    "answers": [
+      "pink and white",
+      "purple",
+      "lavender",
+      "purple",
+      "pink",
+      "blue",
+      "white",
+      "pink",
+      "lavender",
+      "pink"
+    ],
+    "multiple_choice_answer": "pink"
+  },
+  {
+    "question_id": 467022017,
+    "image_id": 467022,
+    "image": "data/images/COCO_val2014_000000467022.jpg",
+    "question": "Where is the cup?",
+    "answers": [
+      "desk",
+      "on nightstand",
+      "on table",
+      "on coffee table",
+      "table",
+      "on table",
+      "brown",
+      "table",
+      "table",
+      "table"
+    ],
+    "multiple_choice_answer": "table"
+  },
+  {
+    "question_id": 555461000,
+    "image_id": 555461,
+    "image": "data/images/COCO_val2014_000000555461.jpg",
+    "question": "What keeps the man's head warm?",
+    "answers": [
+      "hats",
+      "2 hats",
+      "hat",
+      "hat",
+      "hat",
+      "beanie",
+      "2 hats",
+      "had",
+      "hat",
+      "hat"
+    ],
+    "multiple_choice_answer": "hat"
+  },
+  {
+    "question_id": 83036046,
+    "image_id": 83036,
+    "image": "data/images/COCO_val2014_000000083036.jpg",
+    "question": "Which of these laptops is the most outdated?",
+    "answers": [
+      "one in foreground",
+      "foreground one",
+      "closest one",
+      "bottom right",
+      "one near camera",
+      "closest",
+      "one on right",
+      "foreground",
+      "first",
+      "one of right"
+    ],
+    "multiple_choice_answer": "foreground"
+  },
+  {
+    "question_id": 543497008,
+    "image_id": 543497,
+    "image": "data/images/COCO_val2014_000000543497.jpg",
+    "question": "What color is the window frame?",
+    "answers": [
+      "brown",
+      "brown",
+      "brown",
+      "tan",
+      "brown",
+      "brown",
+      "brown",
+      "brown",
+      "brown",
+      "brown"
+    ],
+    "multiple_choice_answer": "brown"
+  },
+  {
+    "question_id": 245764002,
+    "image_id": 245764,
+    "image": "data/images/COCO_val2014_000000245764.jpg",
+    "question": "What is next to the toilet paper?",
+    "answers": [
+      "brush",
+      "hairbrush",
+      "brush",
+      "hair brush",
+      "hair brush",
+      "towel",
+      "hair brush",
+      "hairbrush",
+      "brush",
+      "brush"
+    ],
+    "multiple_choice_answer": "brush"
+  },
+  {
+    "question_id": 219688005,
+    "image_id": 219688,
+    "image": "data/images/COCO_val2014_000000219688.jpg",
+    "question": "Is there graffiti in this picture?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 89541000,
+    "image_id": 89541,
+    "image": "data/images/COCO_val2014_000000089541.jpg",
+    "question": "Is this vegan?",
+    "answers": [
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 464682007,
+    "image_id": 464682,
+    "image": "data/images/COCO_val2014_000000464682.jpg",
+    "question": "What are the red stripes?",
+    "answers": [
+      "meat",
+      "meat",
+      "food",
+      "meat",
+      "meat",
+      "ham",
+      "meat",
+      "roast beef",
+      "beef",
+      "meat"
+    ],
+    "multiple_choice_answer": "meat"
+  },
+  {
+    "question_id": 516194008,
+    "image_id": 516194,
+    "image": "data/images/COCO_val2014_000000516194.jpg",
+    "question": "Does the dog appear happy?",
+    "answers": [
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 125160002,
+    "image_id": 125160,
+    "image": "data/images/COCO_val2014_000000125160.jpg",
+    "question": "Does the elephant have tusks?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 71495001,
+    "image_id": 71495,
+    "image": "data/images/COCO_val2014_000000071495.jpg",
+    "question": "What does the sign depict?",
+    "answers": [
+      "extinguisher",
+      "fire extinguisher",
+      "fire extinguisher",
+      "extinguisher",
+      "extinguisher",
+      "fire extinguisher",
+      "fire extinguisher",
+      "extinguisher",
+      "extintor",
+      "extortion"
+    ],
+    "multiple_choice_answer": "fire extinguisher"
+  },
+  {
+    "question_id": 391463015,
+    "image_id": 391463,
+    "image": "data/images/COCO_val2014_000000391463.jpg",
+    "question": "What is in her right hand?",
+    "answers": [
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "surfboard",
+      "nothing"
+    ],
+    "multiple_choice_answer": "surfboard"
+  },
+  {
+    "question_id": 321935011,
+    "image_id": 321935,
+    "image": "data/images/COCO_val2014_000000321935.jpg",
+    "question": "Does the clock tower provide light for the street?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 158770007,
+    "image_id": 158770,
+    "image": "data/images/COCO_val2014_000000158770.jpg",
+    "question": "What type of bear is the white one?",
+    "answers": [
+      "princess",
+      "teddy bear",
+      "teddy",
+      "stuffed",
+      "princess",
+      "teddy",
+      "stuffed",
+      "polar",
+      "doll",
+      "teddy bear"
+    ],
+    "multiple_choice_answer": "teddy bear"
+  },
+  {
+    "question_id": 144635000,
+    "image_id": 144635,
+    "image": "data/images/COCO_val2014_000000144635.jpg",
+    "question": "How many pillows are there?",
+    "answers": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "multiple_choice_answer": "2"
+  },
+  {
+    "question_id": 407121002,
+    "image_id": 407121,
+    "image": "data/images/COCO_val2014_000000407121.jpg",
+    "question": "What is the typing on?",
+    "answers": [
+      "computer",
+      "keyboard",
+      "keyboard",
+      "mouse",
+      "keyboard",
+      "computer",
+      "laptop",
+      "keyboard",
+      "keyboard",
+      "keyboard"
+    ],
+    "multiple_choice_answer": "keyboard"
+  },
+  {
+    "question_id": 103723002,
+    "image_id": 103723,
+    "image": "data/images/COCO_val2014_000000103723.jpg",
+    "question": "Is the elephant afraid of the person?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 534957002,
+    "image_id": 534957,
+    "image": "data/images/COCO_val2014_000000534957.jpg",
+    "question": "Is this a residential scene?",
+    "answers": [
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 182820012,
+    "image_id": 182820,
+    "image": "data/images/COCO_val2014_000000182820.jpg",
+    "question": "Is the man doing two things at once?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 62549001,
+    "image_id": 62549,
+    "image": "data/images/COCO_val2014_000000062549.jpg",
+    "question": "What is this bird sitting on?",
+    "answers": [
+      "shoulder",
+      "hand",
+      "man's hand",
+      "arm",
+      "man's hand",
+      "glove",
+      "glove",
+      "arm",
+      "glove",
+      "hand"
+    ],
+    "multiple_choice_answer": "glove"
+  },
+  {
+    "question_id": 191533006,
+    "image_id": 191533,
+    "image": "data/images/COCO_val2014_000000191533.jpg",
+    "question": "Whose property is this?",
+    "answers": [
+      "rancher",
+      "farmer",
+      "farmer",
+      "private",
+      "farmer",
+      "i don't know",
+      "farmer's",
+      "farmers",
+      "farmer",
+      "farmers"
+    ],
+    "multiple_choice_answer": "farmer"
+  },
+  {
+    "question_id": 70528001,
+    "image_id": 70528,
+    "image": "data/images/COCO_val2014_000000070528.jpg",
+    "question": "What color are her shoe laces?",
+    "answers": [
+      "red",
+      "red",
+      "red",
+      "red",
+      "red",
+      "red",
+      "pink",
+      "black",
+      "red",
+      "red"
+    ],
+    "multiple_choice_answer": "red"
+  },
+  {
+    "question_id": 508985001,
+    "image_id": 508985,
+    "image": "data/images/COCO_val2014_000000508985.jpg",
+    "question": "What are these people riding on?",
+    "answers": [
+      "bicycles",
+      "motorcycles",
+      "motorcycle",
+      "motorbikes",
+      "scooters",
+      "motorbikes",
+      "mopeds",
+      "motorbikes",
+      "scooters",
+      "scooters"
+    ],
+    "multiple_choice_answer": "scooters"
+  },
+  {
+    "question_id": 400815004,
+    "image_id": 400815,
+    "image": "data/images/COCO_val2014_000000400815.jpg",
+    "question": "What color is the truck?",
+    "answers": [
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "gray",
+      "black",
+      "black",
+      "black",
+      "black"
+    ],
+    "multiple_choice_answer": "black"
+  },
+  {
+    "question_id": 343963005,
+    "image_id": 343963,
+    "image": "data/images/COCO_val2014_000000343963.jpg",
+    "question": "How many trains?",
+    "answers": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    "multiple_choice_answer": "0"
+  },
+  {
+    "question_id": 410328005,
+    "image_id": 410328,
+    "image": "data/images/COCO_val2014_000000410328.jpg",
+    "question": "What game is this?",
+    "answers": [
+      "baseball",
+      "baseball",
+      "baseball",
+      "baseball",
+      "baseball",
+      "baseball",
+      "baseball",
+      "baseball",
+      "baseball",
+      "baseball"
+    ],
+    "multiple_choice_answer": "baseball"
+  },
+  {
+    "question_id": 363559000,
+    "image_id": 363559,
+    "image": "data/images/COCO_val2014_000000363559.jpg",
+    "question": "Is there something in this dish that can make cooks eyes water?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 145208012,
+    "image_id": 145208,
+    "image": "data/images/COCO_val2014_000000145208.jpg",
+    "question": "What is the man doing?",
+    "answers": [
+      "surfing",
+      "surfing",
+      "surfing",
+      "surfing",
+      "surfing",
+      "surfing",
+      "surfing",
+      "surfing",
+      "surfing",
+      "surfing"
+    ],
+    "multiple_choice_answer": "surfing"
+  },
+  {
+    "question_id": 139637017,
+    "image_id": 139637,
+    "image": "data/images/COCO_val2014_000000139637.jpg",
+    "question": "Do you think the guy with the bike is tired?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "yes"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 190095002,
+    "image_id": 190095,
+    "image": "data/images/COCO_val2014_000000190095.jpg",
+    "question": "Are there any tropical plants in the scene?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 377730006,
+    "image_id": 377730,
+    "image": "data/images/COCO_val2014_000000377730.jpg",
+    "question": "Is this man an alcoholic?",
+    "answers": [
+      "no",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "unknown",
+      "no",
+      "yes",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 442809000,
+    "image_id": 442809,
+    "image": "data/images/COCO_val2014_000000442809.jpg",
+    "question": "Do you think they sell ice cream here?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 128059003,
+    "image_id": 128059,
+    "image": "data/images/COCO_val2014_000000128059.jpg",
+    "question": "Would this pizza be vegetarian-friendly?",
+    "answers": [
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 146825016,
+    "image_id": 146825,
+    "image": "data/images/COCO_val2014_000000146825.jpg",
+    "question": "What are the numbers of this train?",
+    "answers": [
+      "325016",
+      "on front",
+      "325016",
+      "32501",
+      "32501",
+      "32501",
+      "325016",
+      "55011",
+      "325016",
+      "325016"
+    ],
+    "multiple_choice_answer": "325016"
+  },
+  {
+    "question_id": 560598008,
+    "image_id": 560598,
+    "image": "data/images/COCO_val2014_000000560598.jpg",
+    "question": "Is she baking bread?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 552153005,
+    "image_id": 552153,
+    "image": "data/images/COCO_val2014_000000552153.jpg",
+    "question": "What type of plane?",
+    "answers": [
+      "boat plane",
+      "water plane",
+      "monoplane",
+      "boat plane",
+      "crop",
+      "seaplane",
+      "propeller",
+      "passenger",
+      "water",
+      "seaplane"
+    ],
+    "multiple_choice_answer": "seaplane"
+  },
+  {
+    "question_id": 551974017,
+    "image_id": 551974,
+    "image": "data/images/COCO_val2014_000000551974.jpg",
+    "question": "What color are the walls?",
+    "answers": [
+      "white",
+      "white",
+      "beige",
+      "off white",
+      "white",
+      "white",
+      "beige",
+      "white",
+      "white",
+      "beige"
+    ],
+    "multiple_choice_answer": "white"
+  },
+  {
+    "question_id": 213649004,
+    "image_id": 213649,
+    "image": "data/images/COCO_val2014_000000213649.jpg",
+    "question": "Is there a staircase in this scene?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 426259001,
+    "image_id": 426259,
+    "image": "data/images/COCO_val2014_000000426259.jpg",
+    "question": "Is this place isolated from technology?",
+    "answers": [
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 20403000,
+    "image_id": 20403,
+    "image": "data/images/COCO_val2014_000000020403.jpg",
+    "question": "What is the yellow object?",
+    "answers": [
+      "teddy bear",
+      "bear",
+      "teddy bear",
+      "bear",
+      "teddy bear",
+      "toy bear",
+      "stuffed animal bear",
+      "bear",
+      "teddy bear",
+      "stuffed bear"
+    ],
+    "multiple_choice_answer": "teddy bear"
+  },
+  {
+    "question_id": 193348006,
+    "image_id": 193348,
+    "image": "data/images/COCO_val2014_000000193348.jpg",
+    "question": "What is the boy doing?",
+    "answers": [
+      "brushing",
+      "brushing teeth",
+      "brushing teeth",
+      "brushing teeth",
+      "brushing",
+      "brushing teeth",
+      "brushing teeth",
+      "brushing teeth",
+      "brushing teeth",
+      "brushing his teeth"
+    ],
+    "multiple_choice_answer": "brushing teeth"
+  },
+  {
+    "question_id": 288847012,
+    "image_id": 288847,
+    "image": "data/images/COCO_val2014_000000288847.jpg",
+    "question": "How many cups are there?",
+    "answers": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "multiple_choice_answer": "1"
+  },
+  {
+    "question_id": 171757001,
+    "image_id": 171757,
+    "image": "data/images/COCO_val2014_000000171757.jpg",
+    "question": "What time was the pic taken?",
+    "answers": [
+      "night",
+      "night",
+      "night",
+      "night",
+      "sunset",
+      "dusk",
+      "night",
+      "not sure",
+      "night",
+      "night"
+    ],
+    "multiple_choice_answer": "night"
+  },
+  {
+    "question_id": 462904001,
+    "image_id": 462904,
+    "image": "data/images/COCO_val2014_000000462904.jpg",
+    "question": "What is this animal?",
+    "answers": [
+      "donkey",
+      "donkey",
+      "horse",
+      "horse",
+      "donkey",
+      "horse",
+      "horse",
+      "pony",
+      "horse",
+      "horse"
+    ],
+    "multiple_choice_answer": "horse"
+  },
+  {
+    "question_id": 36484000,
+    "image_id": 36484,
+    "image": "data/images/COCO_val2014_000000036484.jpg",
+    "question": "Is the cat writing a note on the paper?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 403995000,
+    "image_id": 403995,
+    "image": "data/images/COCO_val2014_000000403995.jpg",
+    "question": "Are the umbrellas closed?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 328286001,
+    "image_id": 328286,
+    "image": "data/images/COCO_val2014_000000328286.jpg",
+    "question": "What city is this?",
+    "answers": [
+      "brisbane",
+      "brisbane",
+      "brisbane",
+      "new york",
+      "brisbane",
+      "boston",
+      "chicago",
+      "unknown",
+      "new york",
+      "toronto"
+    ],
+    "multiple_choice_answer": "brisbane"
+  },
+  {
+    "question_id": 370929000,
+    "image_id": 370929,
+    "image": "data/images/COCO_val2014_000000370929.jpg",
+    "question": "What is on the tracks?",
+    "answers": [
+      "train",
+      "train",
+      "subway",
+      "subway train",
+      "train",
+      "train",
+      "red",
+      "train",
+      "train",
+      "train"
+    ],
+    "multiple_choice_answer": "train"
+  },
+  {
+    "question_id": 85007004,
+    "image_id": 85007,
+    "image": "data/images/COCO_val2014_000000085007.jpg",
+    "question": "How many young women?",
+    "answers": [
+      "2",
+      "2",
+      "2",
+      "1",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "multiple_choice_answer": "2"
+  },
+  {
+    "question_id": 14029003,
+    "image_id": 14029,
+    "image": "data/images/COCO_val2014_000000014029.jpg",
+    "question": "Is this on a beach?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 138115000,
+    "image_id": 138115,
+    "image": "data/images/COCO_val2014_000000138115.jpg",
+    "question": "How would you describe the man's hair?",
+    "answers": [
+      "bald",
+      "balding",
+      "gray and balding",
+      "white",
+      "balding",
+      "bald",
+      "almost bold",
+      "bald",
+      "balding",
+      "bald"
+    ],
+    "multiple_choice_answer": "bald"
+  },
+  {
+    "question_id": 364592004,
+    "image_id": 364592,
+    "image": "data/images/COCO_val2014_000000364592.jpg",
+    "question": "What surface are they playing on?",
+    "answers": [
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass",
+      "grass"
+    ],
+    "multiple_choice_answer": "grass"
+  },
+  {
+    "question_id": 476417000,
+    "image_id": 476417,
+    "image": "data/images/COCO_val2014_000000476417.jpg",
+    "question": "Where is the panda sitting?",
+    "answers": [
+      "ground",
+      "zoo",
+      "forest",
+      "on ground",
+      "ground",
+      "ground",
+      "on grass",
+      "ground",
+      "outside",
+      "in zoo"
+    ],
+    "multiple_choice_answer": "ground"
+  },
+  {
+    "question_id": 133000008,
+    "image_id": 133000,
+    "image": "data/images/COCO_val2014_000000133000.jpg",
+    "question": "Are the words written on the vehicle written in English?",
+    "answers": [
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 13379005,
+    "image_id": 13379,
+    "image": "data/images/COCO_val2014_000000013379.jpg",
+    "question": "Is this likely at a school?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 251065002,
+    "image_id": 251065,
+    "image": "data/images/COCO_val2014_000000251065.jpg",
+    "question": "What is the color of the toilet seat?",
+    "answers": [
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black",
+      "black"
+    ],
+    "multiple_choice_answer": "black"
+  },
+  {
+    "question_id": 34417003,
+    "image_id": 34417,
+    "image": "data/images/COCO_val2014_000000034417.jpg",
+    "question": "Does the sign say \"hot\"?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 155189001,
+    "image_id": 155189,
+    "image": "data/images/COCO_val2014_000000155189.jpg",
+    "question": "Is this man wearing a hat?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 190767003,
+    "image_id": 190767,
+    "image": "data/images/COCO_val2014_000000190767.jpg",
+    "question": "Are any of the animals in the photo not eating?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 204935000,
+    "image_id": 204935,
+    "image": "data/images/COCO_val2014_000000204935.jpg",
+    "question": "What is the watermark name on the photo?",
+    "answers": [
+      "sugoipix",
+      "sugoipix",
+      "sugoipix",
+      "sugoipix",
+      "sugoipix",
+      "sugoipix",
+      "sugoipix",
+      "sugoipix",
+      "sugoipix",
+      "sugoipix"
+    ],
+    "multiple_choice_answer": "sugoipix"
+  },
+  {
+    "question_id": 335132005,
+    "image_id": 335132,
+    "image": "data/images/COCO_val2014_000000335132.jpg",
+    "question": "How many clock faces are there?",
+    "answers": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "multiple_choice_answer": "2"
+  },
+  {
+    "question_id": 31092001,
+    "image_id": 31092,
+    "image": "data/images/COCO_val2014_000000031092.jpg",
+    "question": "What headgear is this individual wearing to protect from getting hurt?",
+    "answers": [
+      "helmet",
+      "helmet",
+      "helmet",
+      "helmet",
+      "helmet",
+      "helmet",
+      "helmet",
+      "helmet",
+      "helmet",
+      "helmet"
+    ],
+    "multiple_choice_answer": "helmet"
+  },
+  {
+    "question_id": 189845019,
+    "image_id": 189845,
+    "image": "data/images/COCO_val2014_000000189845.jpg",
+    "question": "How many picture taking devices are visible?",
+    "answers": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "multiple_choice_answer": "1"
+  },
+  {
+    "question_id": 532548005,
+    "image_id": 532548,
+    "image": "data/images/COCO_val2014_000000532548.jpg",
+    "question": "What fruit is sliced?",
+    "answers": [
+      "pepper",
+      "none",
+      "pepper",
+      "not sure",
+      "pineapple",
+      "yes",
+      "tomato",
+      "tomato",
+      "tomato",
+      "none"
+    ],
+    "multiple_choice_answer": "tomato"
+  },
+  {
+    "question_id": 23893000,
+    "image_id": 23893,
+    "image": "data/images/COCO_val2014_000000023893.jpg",
+    "question": "What sport is being played in this scene?",
+    "answers": [
+      "baseball",
+      "baseball",
+      "football",
+      "baseball",
+      "baseball",
+      "baseball",
+      "baseball",
+      "football",
+      "baseball",
+      "baseball"
+    ],
+    "multiple_choice_answer": "baseball"
+  },
+  {
+    "question_id": 446117002,
+    "image_id": 446117,
+    "image": "data/images/COCO_val2014_000000446117.jpg",
+    "question": "Is this a fruit or vegetable?",
+    "answers": [
+      "fruit",
+      "fruit",
+      "fruit",
+      "fruit",
+      "fruit",
+      "fruit",
+      "fruit",
+      "fruit",
+      "fruit",
+      "fruit"
+    ],
+    "multiple_choice_answer": "fruit"
+  },
+  {
+    "question_id": 524575003,
+    "image_id": 524575,
+    "image": "data/images/COCO_val2014_000000524575.jpg",
+    "question": "What animal is in front of their giraffes?",
+    "answers": [
+      "ox",
+      "water buffalo",
+      "moose",
+      "buffalo",
+      "cape buffalo",
+      "elk",
+      "buffalo",
+      "buffalo",
+      "buffalo",
+      "buffalo"
+    ],
+    "multiple_choice_answer": "buffalo"
+  },
+  {
+    "question_id": 450308001,
+    "image_id": 450308,
+    "image": "data/images/COCO_val2014_000000450308.jpg",
+    "question": "How deep is the water?",
+    "answers": [
+      "20 cm",
+      "1 feet",
+      "ankle deep",
+      "little over half foot deep",
+      "yes",
+      "1 ft",
+      "6\"",
+      "1 foot",
+      "2 feet",
+      "mid shin"
+    ],
+    "multiple_choice_answer": "6\""
+  },
+  {
+    "question_id": 38726001,
+    "image_id": 38726,
+    "image": "data/images/COCO_val2014_000000038726.jpg",
+    "question": "What's on his left wrist?",
+    "answers": [
+      "watch",
+      "watch",
+      "watch",
+      "watch",
+      "watch",
+      "watch",
+      "watch",
+      "watch",
+      "watch",
+      "watch"
+    ],
+    "multiple_choice_answer": "watch"
+  },
+  {
+    "question_id": 125085000,
+    "image_id": 125085,
+    "image": "data/images/COCO_val2014_000000125085.jpg",
+    "question": "Is this a major league team?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 125242000,
+    "image_id": 125242,
+    "image": "data/images/COCO_val2014_000000125242.jpg",
+    "question": "What is in between the pizza and the plates?",
+    "answers": [
+      "paper",
+      "wax paper",
+      "napkins",
+      "paper towel",
+      "napkin",
+      "napkin",
+      "paper",
+      "napkins",
+      "paper",
+      "paper"
+    ],
+    "multiple_choice_answer": "paper"
+  },
+  {
+    "question_id": 68198000,
+    "image_id": 68198,
+    "image": "data/images/COCO_val2014_000000068198.jpg",
+    "question": "Is there anyone in the room?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 172716001,
+    "image_id": 172716,
+    "image": "data/images/COCO_val2014_000000172716.jpg",
+    "question": "Is the person being safe?",
+    "answers": [
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 324595002,
+    "image_id": 324595,
+    "image": "data/images/COCO_val2014_000000324595.jpg",
+    "question": "What are they playing?",
+    "answers": [
+      "frisbie",
+      "frisbee",
+      "frisbee",
+      "frisbee",
+      "frisbee",
+      "frisbee",
+      "frisbee",
+      "frisbee",
+      "frisbee",
+      "frisbee"
+    ],
+    "multiple_choice_answer": "frisbee"
+  },
+  {
+    "question_id": 105737002,
+    "image_id": 105737,
+    "image": "data/images/COCO_val2014_000000105737.jpg",
+    "question": "Where is the teddy bear?",
+    "answers": [
+      "on shelf",
+      "on shelf",
+      "bookshelf",
+      "ladder",
+      "on bookshelf",
+      "on bookshelf",
+      "shelf",
+      "ladder",
+      "bookshelf",
+      "on bookshelf"
+    ],
+    "multiple_choice_answer": "on bookshelf"
+  },
+  {
+    "question_id": 509194001,
+    "image_id": 509194,
+    "image": "data/images/COCO_val2014_000000509194.jpg",
+    "question": "Is this tennis player wearing a hat?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 124991001,
+    "image_id": 124991,
+    "image": "data/images/COCO_val2014_000000124991.jpg",
+    "question": "What does the orange sign say?",
+    "answers": [
+      "utility work ahead",
+      "utility work ahead",
+      "utility work ahead",
+      "utility work ahead",
+      "utility work ahead",
+      "utility work ahead",
+      "utility work ahead",
+      "utility work ahead",
+      "utility work ahead",
+      "utility work ahead"
+    ],
+    "multiple_choice_answer": "utility work ahead"
+  },
+  {
+    "question_id": 85914000,
+    "image_id": 85914,
+    "image": "data/images/COCO_val2014_000000085914.jpg",
+    "question": "What are the green foods?",
+    "answers": [
+      "green bean",
+      "asparagus and broccoli",
+      "green beans, broccoli, spinach",
+      "broccoli asparagus",
+      "broccoli",
+      "broccoli",
+      "broccoli",
+      "broccoli",
+      "broccolini",
+      "gai lan"
+    ],
+    "multiple_choice_answer": "broccoli"
+  },
+  {
+    "question_id": 235252038,
+    "image_id": 235252,
+    "image": "data/images/COCO_val2014_000000235252.jpg",
+    "question": "How many animal are there?",
+    "answers": [
+      "3",
+      "3",
+      "3",
+      "3",
+      "3",
+      "3",
+      "3",
+      "3",
+      "3",
+      "3"
+    ],
+    "multiple_choice_answer": "3"
+  },
+  {
+    "question_id": 113867000,
+    "image_id": 113867,
+    "image": "data/images/COCO_val2014_000000113867.jpg",
+    "question": "Is this a church?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      ":yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 205101015,
+    "image_id": 205101,
+    "image": "data/images/COCO_val2014_000000205101.jpg",
+    "question": "Is the sandwich on a cutting board?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 415741000,
+    "image_id": 415741,
+    "image": "data/images/COCO_val2014_000000415741.jpg",
+    "question": "Do you think this is a high end hotel?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 27658002,
+    "image_id": 27658,
+    "image": "data/images/COCO_val2014_000000027658.jpg",
+    "question": "What does it say on the fire hydrant?",
+    "answers": [
+      "nothing",
+      "nothing",
+      "nothing",
+      "nothing",
+      "fart",
+      "nothing",
+      "nothing",
+      "water",
+      "nothing",
+      "nothing"
+    ],
+    "multiple_choice_answer": "nothing"
+  },
+  {
+    "question_id": 291202000,
+    "image_id": 291202,
+    "image": "data/images/COCO_val2014_000000291202.jpg",
+    "question": "Are those flowers next to the man?",
+    "answers": [
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "behind"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 424879005,
+    "image_id": 424879,
+    "image": "data/images/COCO_val2014_000000424879.jpg",
+    "question": "How many windows are visible?",
+    "answers": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "1",
+      "2",
+      "2",
+      "2",
+      "1",
+      "2"
+    ],
+    "multiple_choice_answer": "2"
+  },
+  {
+    "question_id": 270376013,
+    "image_id": 270376,
+    "image": "data/images/COCO_val2014_000000270376.jpg",
+    "question": "What color is the minivan on the street to the right?",
+    "answers": [
+      "white",
+      "white",
+      "white",
+      "white",
+      "white",
+      "white",
+      "white",
+      "yes",
+      "white",
+      "white"
+    ],
+    "multiple_choice_answer": "white"
+  },
+  {
+    "question_id": 451915009,
+    "image_id": 451915,
+    "image": "data/images/COCO_val2014_000000451915.jpg",
+    "question": "Is there a lifeguard stand?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 571279011,
+    "image_id": 571279,
+    "image": "data/images/COCO_val2014_000000571279.jpg",
+    "question": "Are there any grapes?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 214527041,
+    "image_id": 214527,
+    "image": "data/images/COCO_val2014_000000214527.jpg",
+    "question": "Is this photo color?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 401850004,
+    "image_id": 401850,
+    "image": "data/images/COCO_val2014_000000401850.jpg",
+    "question": "Is the man riding a bike?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 238291001,
+    "image_id": 238291,
+    "image": "data/images/COCO_val2014_000000238291.jpg",
+    "question": "What kind of trees are these?",
+    "answers": [
+      "oak",
+      "grass",
+      "bushes",
+      "flowering",
+      "magnolia",
+      "oak",
+      "oak",
+      "maple",
+      "oak",
+      "evergreen"
+    ],
+    "multiple_choice_answer": "oak"
+  },
+  {
+    "question_id": 570001000,
+    "image_id": 570001,
+    "image": "data/images/COCO_val2014_000000570001.jpg",
+    "question": "Can I stop here?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 401249004,
+    "image_id": 401249,
+    "image": "data/images/COCO_val2014_000000401249.jpg",
+    "question": "Is the man's neck tie covered in an element table?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 138078000,
+    "image_id": 138078,
+    "image": "data/images/COCO_val2014_000000138078.jpg",
+    "question": "Are these children running or standing still?",
+    "answers": [
+      "standing still",
+      "standing still",
+      "standing",
+      "standing",
+      "standing still",
+      "standing still",
+      "standing still",
+      "standing still",
+      "standing still",
+      "standing still"
+    ],
+    "multiple_choice_answer": "standing still"
+  },
+  {
+    "question_id": 91110001,
+    "image_id": 91110,
+    "image": "data/images/COCO_val2014_000000091110.jpg",
+    "question": "What color is the frisbee?",
+    "answers": [
+      "white",
+      "white",
+      "white",
+      "white",
+      "white",
+      "white",
+      "white",
+      "white",
+      "white",
+      "white"
+    ],
+    "multiple_choice_answer": "white"
+  },
+  {
+    "question_id": 465422002,
+    "image_id": 465422,
+    "image": "data/images/COCO_val2014_000000465422.jpg",
+    "question": "Is he tired?",
+    "answers": [
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 76765001,
+    "image_id": 76765,
+    "image": "data/images/COCO_val2014_000000076765.jpg",
+    "question": "Is this person wearing flip flops?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 212766015,
+    "image_id": 212766,
+    "image": "data/images/COCO_val2014_000000212766.jpg",
+    "question": "Does someone have a birthday?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 153976001,
+    "image_id": 153976,
+    "image": "data/images/COCO_val2014_000000153976.jpg",
+    "question": "What are the white lines for?",
+    "answers": [
+      "parking",
+      "parking spaces",
+      "outline parking space",
+      "parking",
+      "parking",
+      "car parking",
+      "parking",
+      "they mark parking spaces",
+      "designate parking spots",
+      "parking"
+    ],
+    "multiple_choice_answer": "parking"
+  },
+  {
+    "question_id": 372706006,
+    "image_id": 372706,
+    "image": "data/images/COCO_val2014_000000372706.jpg",
+    "question": "What color is the license plate?",
+    "answers": [
+      "red",
+      "red",
+      "black",
+      "red",
+      "black",
+      "white",
+      "red",
+      "red",
+      "black",
+      "red"
+    ],
+    "multiple_choice_answer": "red"
+  },
+  {
+    "question_id": 470932007,
+    "image_id": 470932,
+    "image": "data/images/COCO_val2014_000000470932.jpg",
+    "question": "What is on the elephants neck?",
+    "answers": [
+      "medal",
+      "bells",
+      "medal",
+      "necklace",
+      "bells",
+      "medal",
+      "bells",
+      "necklace",
+      "bells",
+      "medal"
+    ],
+    "multiple_choice_answer": "medal"
+  },
+  {
+    "question_id": 404687000,
+    "image_id": 404687,
+    "image": "data/images/COCO_val2014_000000404687.jpg",
+    "question": "What cartoon character is on one of the ties?",
+    "answers": [
+      "speed racer",
+      "airman",
+      "speed racer",
+      "speed racer",
+      "speed racer",
+      "goh mifune , aka speed racer",
+      "motor racer",
+      "speed racer",
+      "mad max",
+      "speed racer"
+    ],
+    "multiple_choice_answer": "speed racer"
+  },
+  {
+    "question_id": 551315000,
+    "image_id": 551315,
+    "image": "data/images/COCO_val2014_000000551315.jpg",
+    "question": "Is there a crowd in the image?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "fire hydrant",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 332027001,
+    "image_id": 332027,
+    "image": "data/images/COCO_val2014_000000332027.jpg",
+    "question": "Are there people close by?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 486093000,
+    "image_id": 486093,
+    "image": "data/images/COCO_val2014_000000486093.jpg",
+    "question": "How many people are standing on their board?",
+    "answers": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "multiple_choice_answer": "0"
+  },
+  {
+    "question_id": 271785004,
+    "image_id": 271785,
+    "image": "data/images/COCO_val2014_000000271785.jpg",
+    "question": "Are there any animals in the water?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 106272026,
+    "image_id": 106272,
+    "image": "data/images/COCO_val2014_000000106272.jpg",
+    "question": "What are the large accessories in two of the women's hair?",
+    "answers": [
+      "bows",
+      "scrunchies",
+      "scrunchies",
+      "scrunchie",
+      "hair clips",
+      "scrunchies",
+      "pony tail holder",
+      "scrunchies",
+      "scrunchies",
+      "rubber band"
+    ],
+    "multiple_choice_answer": "scrunchies"
+  },
+  {
+    "question_id": 558528000,
+    "image_id": 558528,
+    "image": "data/images/COCO_val2014_000000558528.jpg",
+    "question": "What shoe company is advertised?",
+    "answers": [
+      "dc",
+      "sketchers",
+      "dc",
+      "nike",
+      "dc",
+      "nike",
+      "dc",
+      "nike",
+      "reebok",
+      "nike"
+    ],
+    "multiple_choice_answer": "dc"
+  },
+  {
+    "question_id": 403087003,
+    "image_id": 403087,
+    "image": "data/images/COCO_val2014_000000403087.jpg",
+    "question": "How many boys riding the skateboard?",
+    "answers": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "multiple_choice_answer": "1"
+  },
+  {
+    "question_id": 410493001,
+    "image_id": 410493,
+    "image": "data/images/COCO_val2014_000000410493.jpg",
+    "question": "Has this fruit been picked?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 481582000,
+    "image_id": 481582,
+    "image": "data/images/COCO_val2014_000000481582.jpg",
+    "question": "Is this an urban area?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 429174002,
+    "image_id": 429174,
+    "image": "data/images/COCO_val2014_000000429174.jpg",
+    "question": "Is there a flag in this picture?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 90010005,
+    "image_id": 90010,
+    "image": "data/images/COCO_val2014_000000090010.jpg",
+    "question": "What is the object closest to the animal?",
+    "answers": [
+      "shoe",
+      "shoe",
+      "shoe",
+      "shoe",
+      "phone",
+      "shoe",
+      "shoe",
+      "phone",
+      "shoe",
+      "shoe"
+    ],
+    "multiple_choice_answer": "shoe"
+  },
+  {
+    "question_id": 92765004,
+    "image_id": 92765,
+    "image": "data/images/COCO_val2014_000000092765.jpg",
+    "question": "Are the bananas the most expensive?",
+    "answers": [
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "yes",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 529806002,
+    "image_id": 529806,
+    "image": "data/images/COCO_val2014_000000529806.jpg",
+    "question": "Does this person look like he strikes out?",
+    "answers": [
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 227901010,
+    "image_id": 227901,
+    "image": "data/images/COCO_val2014_000000227901.jpg",
+    "question": "Are the people happy or sad?",
+    "answers": [
+      "sad",
+      "happy",
+      "sad",
+      "happy",
+      "happy",
+      "happy",
+      "bored",
+      "sad",
+      "neither",
+      "happy"
+    ],
+    "multiple_choice_answer": "happy"
+  },
+  {
+    "question_id": 548090003,
+    "image_id": 548090,
+    "image": "data/images/COCO_val2014_000000548090.jpg",
+    "question": "Is the person snowboarding?",
+    "answers": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "no",
+      "no",
+      "no"
+    ],
+    "multiple_choice_answer": "no"
+  },
+  {
+    "question_id": 455040001,
+    "image_id": 455040,
+    "image": "data/images/COCO_val2014_000000455040.jpg",
+    "question": "Is it cloudy?",
+    "answers": [
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "multiple_choice_answer": "yes"
+  },
+  {
+    "question_id": 60932002,
+    "image_id": 60932,
+    "image": "data/images/COCO_val2014_000000060932.jpg",
+    "question": "What color is the photo?",
+    "answers": [
+      "black and white",
+      "black and white",
+      "black and white",
+      "black and white",
+      "black and white",
+      "black & white",
+      "black and white",
+      "black and white",
+      "black and white",
+      "black and white"
+    ],
+    "multiple_choice_answer": "black and white"
+  },
+  {
+    "question_id": 222054000,
+    "image_id": 222054,
+    "image": "data/images/COCO_val2014_000000222054.jpg",
+    "question": "What kind of truck is this?",
+    "answers": [
+      "tour bus",
+      "bus",
+      "bus",
+      "bus",
+      "bus",
+      "bus",
+      "bus",
+      "bus",
+      "bus",
+      "bus"
+    ],
+    "multiple_choice_answer": "bus"
+  },
+  {
+    "question_id": 480793001,
+    "image_id": 480793,
+    "image": "data/images/COCO_val2014_000000480793.jpg",
+    "question": "What is the object on the tank of the toilet?",
+    "answers": [
+      "candle holder",
+      "candle holder",
+      "candle",
+      "curtain",
+      "candles",
+      "candles",
+      "candle holder",
+      "candle",
+      "candle holder",
+      "candles"
+    ],
+    "multiple_choice_answer": "candle holder"
+  }
+]

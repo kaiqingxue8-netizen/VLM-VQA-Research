@@ -1,0 +1,11 @@
+{
+    "model": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+    "dataset": "VQAv2 Validation",
+    "total_examples": 5,
+    "overall_vqa_accuracy_percent": 40.0,
+    "average_inference_time_seconds": 6.7898,
+    "fully_correct_count": 2,
+    "partially_correct_count": 0,
+    "zero_score_count": 3,
+    "scoring_method": "VQA leave-one-annotator-out scoring with basic answer normalization"
+}
